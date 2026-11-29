@@ -49,7 +49,7 @@ interface Gist {
 }
 ```
 
-Anglická vrstva `src/data/en/gists/<úroveň>.json`: `{ id, sk, answer, distractors }` (sk = anglický preklad textu),
+Anglická vrstva `src/data/en/gists/<úroveň>.json`: `{ id, en, answer, distractors }` (en = anglický preklad textu),
 spojená podľa id ako pri vetách. `src/data/index.ts` načíta oboje cez `import.meta.glob`.
 
 ### 3.2 Pravidlá písania
