@@ -1,5 +1,5 @@
-import { Blocks, BookOpen, Headphones, Languages, Link2, ListChecks, Mic, PencilLine, Repeat2, SearchCheck, ThumbsUp, type LucideIcon } from 'lucide-react'
-import { topicById } from '../../data'
+import { Blocks, BookOpen, BookOpenText, Headphones, Languages, Link2, ListChecks, Mic, PencilLine, Repeat2, SearchCheck, ThumbsUp, type LucideIcon } from 'lucide-react'
+import { gists, topicById } from '../../data'
 import type { Level } from '../../data/types'
 import { t } from '../../i18n'
 import { TABLE_TENSES, TENSE_LABELS, type TableTense } from '../../lib/conjugate'
@@ -35,7 +35,8 @@ const exercise = (type: ExerciseType, icon: LucideIcon, available = true): Exerc
   },
 })
 
-export const EXERCISES: ExerciseInfo[] = [
+/** Every exercise type, also one this variant does not show (its name stays known: Chyby, Prehľad, Domov). */
+const ALL_EXERCISES: ExerciseInfo[] = [
   exercise('cloze', PencilLine),
   exercise('choice', ListChecks),
   exercise('vocab', BookOpen),
@@ -47,9 +48,16 @@ export const EXERCISES: ExerciseInfo[] = [
   exercise('truefalse', ThumbsUp),
   exercise('findmistake', SearchCheck),
   exercise('matching', Link2),
+  exercise('gist', BookOpenText),
 ]
 
-export const exerciseInfo = (type: ExerciseType) => EXERCISES.find((e) => e.type === type)!
+/** The exercises offered: Porozumenie textu has no texts under the Spain variant, so no card. */
+export const EXERCISES: ExerciseInfo[] = ALL_EXERCISES.filter((e) => e.type !== 'gist' || gists.length > 0)
+
+/** Whether the exercise is offered here (a stored lesson of a hidden one is not picked up). */
+export const isOffered = (type: ExerciseType) => EXERCISES.some((e) => e.type === type)
+
+export const exerciseInfo = (type: ExerciseType) => ALL_EXERCISES.find((e) => e.type === type)!
 
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2']
 

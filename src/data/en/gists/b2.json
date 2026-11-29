@@ -1,0 +1,102 @@
+[
+  {
+    "id": "g301",
+    "en": "When my company announced that we could work from home forever, it seemed like a dream. In the first months I saved time and money, and I could finally have breakfast in peace. Little by little, though, I started to feel isolated: I only talked to my coworkers on video calls and hardly left the apartment. Now I go to the office two days a week, even though nobody makes me. If someone had told me a year ago that I'd miss the traffic, I wouldn't have believed it.",
+    "answer": "Feeling lonely at home, she chose to go back to the office.",
+    "distractors": [
+      "Working from home pleased her at first, but her company forced her back to the office.",
+      "Working from home bothered her from the start, but now she finally enjoys it.",
+      "Working from home saves her time, so she never goes to the office anymore."
+    ]
+  },
+  {
+    "id": "g302",
+    "en": "Last summer we went kayaking on the Bacalar lagoon, famous for its seven shades of blue. The guide explained that the stromatolites along the shore are among the oldest living things on the planet, and that just stepping on them damages them. I was surprised that, despite the signs, several tourists climbed onto them to take photos. When we mentioned it to the guide, he shrugged and said nobody keeps watch. I left with a mix of wonder and sadness.",
+    "answer": "The lovely lagoon enchanted her, but she was upset by tourists damaging the stromatolites.",
+    "distractors": [
+      "The lovely lagoon enchanted her, and the guide strictly made sure nobody damaged anything.",
+      "The guide let her take photos on the stromatolites because they can't be damaged.",
+      "The lagoon disappointed her because the water wasn't as blue as in the photos."
+    ]
+  },
+  {
+    "id": "g303",
+    "en": "My grandfather never talked about his childhood in the countryside. Whenever we asked, he changed the subject or said those were times not worth remembering. Last year, shortly before he died, he asked me to take him to his village in Zacatecas. We walked the streets in silence until he stopped in front of a ruined house and told me, for the first time, that he had worked there since he was eight. I understood then why he had preferred to keep quiet.",
+    "answer": "Grandpa kept quiet about his hard childhood until he showed his grandson where he'd worked as a boy.",
+    "distractors": [
+      "Grandpa loved talking about his happy childhood in the countryside and once took his grandson to his village.",
+      "The grandson learned grandpa had worked as a child from letters found after his death.",
+      "Grandpa wanted to go to his village to buy the old house he was born in."
+    ]
+  },
+  {
+    "id": "g304",
+    "en": "Ten years ago, nobody in my neighborhood knew what ramen was. Today there are four Japanese restaurants on the same street, and on Fridays you have to wait in line for a table. Doña Rosa, who has sold tamales on the corner for thirty years, confessed to me that at first she was afraid of losing customers. The funny thing is that the opposite happened: people who leave the restaurants still hungry buy a tamal for the road. \"I wish they'd open more,\" she told me, laughing.",
+    "answer": "The Japanese restaurants didn't take Doña Rosa's customers; they brought her more.",
+    "distractors": [
+      "The Japanese restaurants took Doña Rosa's customers, so she stopped selling tamales.",
+      "Doña Rosa opened a Japanese restaurant because tamales no longer sold.",
+      "The Japanese restaurants are empty because people prefer tamales."
+    ]
+  },
+  {
+    "id": "g305",
+    "en": "For years I thought six hours of sleep was enough. I worked late, drank three coffees a day and was proud of how little I rested. Everything changed when I started forgetting simple things, like where I'd left my keys or a coworker's name. The neurologist explained that I had no illness: my brain simply wasn't resting. She recommended that I sleep at least eight hours and stop coffee after noon. A month later, the difference is huge.",
+    "answer": "Her forgetfulness came from too little sleep; sleeping more, she feels much better.",
+    "distractors": [
+      "Her forgetfulness came from an illness the doctor found and treats with pills.",
+      "Her forgetfulness came from too little sleep, but even eight hours a night didn't help her at all.",
+      "The doctor advised her to drink more coffee to focus better during the day."
+    ]
+  },
+  {
+    "id": "g306",
+    "en": "My fifteen-year-old son wants to drop out of high school to make videos online. He says one of his friends already earns more than his parents and that school teaches him nothing useful. My first reaction was to forbid it, but my wife convinced me that we should listen to him. In the end we reached a deal: he'll keep studying, and if his grades don't drop, we'll buy him a better camera. We'll see how long his enthusiasm lasts.",
+    "answer": "Their son wanted to quit school for videos; they agreed he'll study and get a camera.",
+    "distractors": [
+      "Their son wanted to quit school for videos and the parents finally let him.",
+      "Their son wanted to quit school for videos, but his father strictly forbade it and his wife agreed.",
+      "Their son has bad grades, so his parents took his camera away."
+    ]
+  },
+  {
+    "id": "g307",
+    "en": "Since I retired, I've learned to play the guitar, something I'd always wanted to do. My granddaughter teaches me chords on a video call every Saturday, and during the week I practice an hour a day. At first my fingers hurt so much that I thought about giving up. Now I can play about five songs by José Alfredo Jiménez, although my wife says I sing them worse than I play them. Next month I'll play for the first time at the family party.",
+    "answer": "A retiree learned guitar with his granddaughter's help and will soon play for the family.",
+    "distractors": [
+      "A retiree wanted to learn guitar but gave up because his fingers hurt.",
+      "The granddaughter is learning guitar from her grandpa and will play at the party.",
+      "A retiree teaches his granddaughter to sing José Alfredo Jiménez songs on video calls."
+    ]
+  },
+  {
+    "id": "g308",
+    "en": "When I arrived in Monterrey to study, I thought I spoke good Spanish. On the first day, a classmate asked me if I wanted to go for carne asada \"al ratito\", and I stood there waiting for five minutes. Later I learned that \"al ratito\" could mean any time that afternoon. It also took me a while to understand that \"ahorita\" almost never means \"right now\". Today I laugh at those mix-ups, but at the time I felt lost.",
+    "answer": "Mexican time expressions confused her at first; now she laughs about it.",
+    "distractors": [
+      "Mexican time expressions confused her, so she left her school in Monterrey.",
+      "A classmate invited her to a cookout, but she arrived an hour late.",
+      "From the first day she understood every Mexican time expression."
+    ]
+  },
+  {
+    "id": "g309",
+    "en": "The earthquake woke us up at four in the morning. At first I thought it was a truck passing in the street, until the books started falling off the shelf. We went down the five floors in our pajamas, with the dog in our arms, and stayed in the park with the neighbors until dawn. Luckily nobody was hurt, although the building has cracks and an engineer will have to check it. Since then I keep shoes and a flashlight next to the bed.",
+    "answer": "After the night quake they fled to the park; nobody was hurt, but the building cracked.",
+    "distractors": [
+      "After the night quake they stayed in the apartment because the building had no damage.",
+      "After the night quake they fled to the park, where one of the neighbors was badly hurt in a fall.",
+      "A truck crashed into the building at night and the books fell off the shelf."
+    ]
+  },
+  {
+    "id": "g310",
+    "en": "Two years ago I decided to log every peso I spent in an app. At the end of the first month I discovered that almost two thousand pesos went on coffee and food delivery, more than I paid for electricity and gas combined. I didn't ban anything, but I started making coffee at home and ordering food only on Fridays. With what I saved that year, I paid for a trip to Oaxaca with my sister. The hardest part wasn't spending less, but looking at the numbers honestly.",
+    "answer": "Logging her spending showed where her money went, and her savings paid for a trip.",
+    "distractors": [
+      "Logging her spending showed that she spends most on electricity and gas.",
+      "Logging her spending scared her so much that she banned all coffee and takeout.",
+      "Her sister paid for the trip to Oaxaca because she hadn't saved anything."
+    ]
+  }
+]

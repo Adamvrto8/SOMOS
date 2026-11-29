@@ -5,7 +5,7 @@ import type { ExerciseType } from './lesson'
 // Stored per device and carried by the settings (backup and account sync).
 
 export const EXERCISE_TYPES = [
-  'cloze', 'choice', 'vocab', 'conjugation', 'builder', 'translation', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching',
+  'cloze', 'choice', 'vocab', 'conjugation', 'builder', 'translation', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching', 'gist',
 ] as const satisfies readonly ExerciseType[]
 // Every exercise type is in the list: this fails to compile when one is added to ExerciseType and not here.
 const _complete: Exclude<ExerciseType, (typeof EXERCISE_TYPES)[number]> extends never ? true : never = true

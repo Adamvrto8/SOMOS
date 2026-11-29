@@ -4,7 +4,7 @@ import { getNumberedLessonCount, type LessonFilter } from '../../lib/lesson'
 import { getFirstUnpassedLesson, getLastActiveLesson, getLessonRecord, progressionGroup, type LessonProgressionMap } from '../../lib/lessonProgress'
 import { startFilter, type OnboardingState } from '../../lib/onboarding'
 import { nextStep, pathCovers, pathStarted, stepHref, unitTitle, type StepId, type UnitState } from '../../lib/path'
-import { filterLabel, filterToParams, isLessonGroup, LEVELS } from '../exercises/exercises'
+import { filterLabel, filterToParams, isLessonGroup, isOffered, LEVELS } from '../exercises/exercises'
 
 export interface ContinueLesson {
   href: string
@@ -39,7 +39,9 @@ export function pathOrLesson(states: readonly UnitState[], progression: LessonPr
  * welcome (src/lib/onboarding.ts), else all topics, A1.
  */
 export function continueLesson(progression: LessonProgressionMap, start: LessonFilter = startFilter()): ContinueLesson {
-  const last = getLastActiveLesson()
+  // A lesson of an exercise this variant does not offer (Porozumenie textu under Spain) is not picked up.
+  const played = getLastActiveLesson()
+  const last = played && isOffered(played.type) ? played : undefined
   let filter: LessonFilter = start
   if (last) {
     const { type } = last

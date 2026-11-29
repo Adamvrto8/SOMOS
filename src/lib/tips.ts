@@ -311,6 +311,7 @@ export function tipFor(task: Task, grade: Grade): TaskTip | undefined {
       return tipForSentence(task.sentence)
     case 'vocab':
     case 'matching':
+    case 'gist':
       return undefined
   }
 }

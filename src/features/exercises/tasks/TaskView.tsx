@@ -6,6 +6,7 @@ import { clozeHint, sentenceTranslation, verbTranslations } from '../../../lib/l
 import { ChoiceOptions } from './ChoiceOptions'
 import { DictationView } from './DictationView'
 import { FindMistakeView } from './FindMistakeView'
+import { GistView } from './GistView'
 import { SentenceWithBlank } from './SentenceWithBlank'
 import { MatchingView } from './MatchingView'
 import { SpeakingView } from './SpeakingView'
@@ -138,6 +139,9 @@ export function TaskView({ task, answer, onAnswer, onSubmit, onSkipRest, onRecor
 
     case 'matching':
       return <MatchingView task={task} onAnswer={onAnswer} onSubmit={onSubmit} status={status} />
+
+    case 'gist':
+      return <GistView task={task} selected={text} onSelect={onAnswer} graded={grade !== null} />
 
     case 'vocab': {
       const isToSpanish = task.direction === 'sk-es'

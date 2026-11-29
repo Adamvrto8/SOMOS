@@ -1,5 +1,5 @@
 import { personLabel, TENSE_LABELS } from '../../lib/conjugate'
-import { sentenceTranslation, wordTranslations } from '../../lib/localized'
+import { gistSummaries, sentenceTranslation, wordTranslations } from '../../lib/localized'
 import type { Task } from '../../lib/lesson'
 
 /** What was asked and the right answer, for mistake lists. */
@@ -18,6 +18,8 @@ export function taskSummary(task: Task): { prompt: string; answer: string } {
     }
     case 'matching':
       return { prompt: task.pairs.map((p) => p.sk).join(' · '), answer: task.pairs.map((p) => p.es).join(' · ') }
+    case 'gist':
+      return { prompt: task.gist.es, answer: gistSummaries(task.gist)[0] }
     default:
       return { prompt: sentenceTranslation(task.sentence), answer: task.sentence.es }
   }

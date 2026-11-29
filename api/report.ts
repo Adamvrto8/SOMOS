@@ -12,7 +12,7 @@ const REQUEST_TIMEOUT_MS = 8000
 
 /** What the app sends; also the row of content_reports (the database adds id, created_at, status). */
 export interface ReportBody {
-  target: string // sentence:s001, word:casa, verb:tener
+  target: string // sentence:s001, word:casa, verb:tener, gist:g001
   detail: string // cloze index, verb form (preterito:yo), vocab direction
   exercise: string
   reason: 'spanish' | 'translation' | 'answer' | 'other'
@@ -32,7 +32,7 @@ export interface ReportDeps {
 }
 
 // Mirrors src/lib/contentReport.ts (ExerciseType + word, ReportReason, TARGET_PATTERN).
-const EXERCISES = ['cloze', 'choice', 'conjugation', 'builder', 'translation', 'vocab', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching', 'word']
+const EXERCISES = ['cloze', 'choice', 'conjugation', 'builder', 'translation', 'vocab', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching', 'gist', 'word']
 const REASONS = ['spanish', 'translation', 'answer', 'other']
 const KEYS = ['target', 'detail', 'exercise', 'reason', 'note', 'answer', 'shown', 'version', 'language']
 
@@ -43,7 +43,7 @@ const text = (v: unknown, max: number, min = 0): v is string => typeof v === 'st
 export function parseReport(body: unknown): ReportBody | null {
   if (!isRecord(body) || Object.keys(body).length !== KEYS.length || !KEYS.every((k) => Object.hasOwn(body, k))) return null
   const { target, detail, exercise, reason, note, answer, shown, version, language } = body
-  if (typeof target !== 'string' || !/^(sentence|word|verb):[a-z0-9ñ-]{1,60}$/.test(target)) return null
+  if (typeof target !== 'string' || !/^(sentence|word|verb|gist):[a-z0-9ñ-]{1,60}$/.test(target)) return null
   if (typeof detail !== 'string' || !/^[a-z0-9:-]{0,40}$/.test(detail)) return null
   if (typeof exercise !== 'string' || !EXERCISES.includes(exercise)) return null
   if (typeof reason !== 'string' || !REASONS.includes(reason)) return null

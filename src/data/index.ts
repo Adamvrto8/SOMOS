@@ -7,7 +7,7 @@ import enTopicsJson from './en/topics.json'
 import esTipsJson from './es/tips.json'
 import { applySentences, applyTips, applyTipsEn, applyWords, hiddenVerbIds, mergeById, otherVariantForms, type SentenceEs, type TipEs, type WordEs } from './applyVariant'
 import { readVariant } from './variant'
-import type { PathEntry, Sentence, SentenceEn, Source, Tip, TipEn, Topic, TopicEn, Verb, VerbEn, Word, WordEn } from './types'
+import type { Gist, GistEn, PathEntry, Sentence, SentenceEn, Source, Tip, TipEn, Topic, TopicEn, Verb, VerbEn, Word, WordEn } from './types'
 
 // Content is split into one file per topic (words/, sentences/) and per batch (verbs/).
 // Vite bundles every file matched here; order = file name, then order inside the file.
@@ -52,6 +52,9 @@ const esSentences =
 // Sentences only Spain says (he comido hoy, vosotros, vale…), ids from s9001.
 const esNewSentences = variant === 'es' ? collect<Sentence>(import.meta.glob('./es/new/sentences/*.json', { eager: true, import: 'default' })) : []
 export const sentences = variant === 'es' ? [...applySentences(baseSentences, esSentences), ...esNewSentences] : baseSentences
+const baseGists = collect<Gist>(import.meta.glob('./gists/*.json', { eager: true, import: 'default' }))
+/** Short texts of Porozumenie textu. They describe Mexico, so the Spain variant has none (the exercise is hidden). */
+export const gists = variant === 'es' ? [] : baseGists
 
 /**
  * What only one variant has: Spain's own words, verbs and sentences (ids s9001…) and the Mexican words and verbs Spain
@@ -70,6 +73,7 @@ export const wordById = new Map(words.map((w) => [w.id, w]))
 export const verbById = new Map(verbs.map((v) => [v.id, v]))
 export const topicById = new Map(topics.map((t) => [t.id, t]))
 export const sentenceById = new Map(sentences.map((s) => [s.id, s]))
+export const gistById = new Map(gists.map((g) => [g.id, g]))
 export const tipById = new Map(tips.map((t) => [t.id, t]))
 export const sourceById = new Map(sources.map((s) => [s.id, s]))
 /** Verb id (infinitive) → its dictionary word id (a slug: "extrañar" → "extranar"). */
@@ -104,6 +108,7 @@ export const english = {
     }),
     ...(variant === 'es' ? collect<SentenceEn>(import.meta.glob('./es/new/en/sentences.json', { eager: true, import: 'default' })) : []),
   ]),
+  gists: byId(collect<GistEn>(import.meta.glob('./en/gists/*.json', { eager: true, import: 'default' }))),
   topics: byId(enTopicsJson as TopicEn[]),
   tips: byId(variant === 'es' ? applyTipsEn(enTipsJson as TipEn[], esTips) : (enTipsJson as TipEn[])),
 }

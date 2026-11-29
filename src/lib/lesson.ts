@@ -1,22 +1,24 @@
 import { sentenceById, sentences, verbById, verbs, vocabWords, wordById } from '../data'
-import type { Cloze, Level, Sentence, Verb, Word } from '../data/types'
+import type { Cloze, Gist, Level, Sentence, Verb, Word } from '../data/types'
 import { t } from '../i18n'
 import { checkAnswer, diffWords, wrongAsWhole, type CheckOptions, type CheckResult, type DiffPart, type Verdict } from './checkAnswer'
 import { conjugate, conjugateVosotros, drillPersonsOf, formText, TABLE_TENSES, TENSE_LEVEL, tensesUpTo, type DrillPerson, type TableTense } from './conjugate'
 import { corrupt, distractorFor, eligibleClozes, matchCapital, stableHash, type Corrupted } from './corrupt'
+import { gistFromItem, gistItems, gistPool, gistTask } from './gist'
 import { getLanguage } from './language'
-import { wordTranslations } from './localized'
+import { gistSummaries, wordTranslations } from './localized'
 import { lookupUpTo } from './knownForms'
 import { matchSpeech, spokenForm, type SpeechMatch } from './speechMatch'
 
-export type ExerciseType = 'cloze' | 'choice' | 'conjugation' | 'builder' | 'translation' | 'vocab' | 'dictation' | 'speaking' | 'truefalse' | 'findmistake' | 'matching'
+export type ExerciseType = 'cloze' | 'choice' | 'conjugation' | 'builder' | 'translation' | 'vocab' | 'dictation' | 'speaking' | 'truefalse' | 'findmistake' | 'matching' | 'gist'
 
 export const LESSON_SIZE = 10
 export const MATCHING_SIZE = 5 // pairs in a round
 export const MATCHING_MAX_WRONG = 2 // wrong pairings a round may have and still count as right
+export const GIST_SIZE = 5 // texts in a lesson of Porozumenie textu
 
-/** A matching lesson is 4 rounds of 5 pairs; every other lesson is LESSON_SIZE tasks. */
-export const lessonSizeOf = (type: ExerciseType) => (type === 'matching' ? 4 : LESSON_SIZE)
+/** A matching lesson is 4 rounds of 5 pairs, a gist lesson 5 texts; every other lesson is LESSON_SIZE tasks. */
+export const lessonSizeOf = (type: ExerciseType) => (type === 'matching' ? 4 : type === 'gist' ? GIST_SIZE : LESSON_SIZE)
 
 export interface LessonFilter {
   type: ExerciseType
@@ -112,6 +114,13 @@ export interface MatchingTask {
   rightOrder: number[] // the right column: indices into pairs, shuffled
 }
 
+export interface GistTask {
+  kind: 'gist'
+  itemId: string // the text's id, "g001"
+  gist: Gist
+  order: number[] // the summaries as shown: indices into gistSummaries(gist), 0 = the right one
+}
+
 export interface VocabTask {
   kind: 'vocab'
   itemId: string
@@ -122,7 +131,7 @@ export interface VocabTask {
   acceptable: string[]
 }
 
-export type Task = ClozeTask | ChoiceTask | ConjugationTask | BuilderTask | TranslationTask | VocabTask | DictationTask | SpeakingTask | TrueFalseTask | FindMistakeTask | MatchingTask
+export type Task = ClozeTask | ChoiceTask | ConjugationTask | BuilderTask | TranslationTask | VocabTask | DictationTask | SpeakingTask | TrueFalseTask | FindMistakeTask | MatchingTask | GistTask
 
 /** Typed text or chosen option, or tile ids slot by slot (builder; '' = a slot left open in the middle). */
 export type Answer = string | string[]
@@ -160,6 +169,8 @@ export function taskKeys(task: Task): TaskKeys {
       return { words: [task.verb.id] }
     case 'matching':
       return { words: task.pairs.map((p) => wordKey(p.word)) }
+    case 'gist':
+      return { sentence: `gist:${task.gist.id}`, words: [] }
     case 'cloze':
     case 'choice':
     case 'truefalse':
@@ -325,6 +336,8 @@ export function availableCount(filter: LessonFilter): number {
       return corruptItems(filter).length
     case 'matching':
       return matchingRounds(matchingWords(filter), filter.topic).length
+    case 'gist':
+      return gistItems(filter).length
     case 'vocab':
       return vocabWords.filter((w) => (!filter.topic || filter.topic === 'all' || w.topics.includes(filter.topic)) && (!filter.level || w.level === filter.level)).length
   }
@@ -613,6 +626,10 @@ export function createLesson(
       const rounds = matchingRounds(shuffle(matchingWords(filter), random), filter.topic).map((words) => matchingTask(words, random))
       return order(rounds, (t) => t.itemId).slice(0, size)
     }
+    case 'gist':
+      return order(gistItems(filter), (g) => g.id)
+        .slice(0, size)
+        .map((g) => gistTask(g, random))
     case 'vocab': {
       // One word of a translation per lesson: "otec" once, not as padre and then as papá.
       const pool = getStablePool(filter).filter((t): t is VocabTask => t.kind === 'vocab')
@@ -669,6 +686,7 @@ function seedFor(type: ExerciseType): number {
     case 'truefalse': return 161803398
     case 'findmistake': return 577215664
     case 'matching': return 141421356
+    case 'gist': return 662607015
   }
 }
 
@@ -809,6 +827,8 @@ function buildStablePool(filter: LessonFilter): Task[] {
       )
       return matchingRounds(ordered, filter.topic).map((words) => matchingTask(words, () => 0.5))
     }
+    case 'gist':
+      return gistPool(filter)
     case 'vocab': {
       const isAll = !filter.topic || filter.topic === 'all'
       const matching = vocabWords.filter(
@@ -930,6 +950,8 @@ export function taskFromItem(exercise: ExerciseType, itemId: string, random: Ran
       if (!word || word.drill === false || (direction !== 'sk-es' && direction !== 'es-sk')) return undefined
       return vocabTask(word, direction)
     }
+    case 'gist':
+      return gistFromItem(itemId, random)
   }
 }
 
@@ -940,7 +962,7 @@ export interface MistakeRef {
   lastWrongAt: number
 }
 
-const EXERCISE_TYPES: ExerciseType[] = ['cloze', 'choice', 'conjugation', 'builder', 'translation', 'vocab', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching']
+const EXERCISE_TYPES: ExerciseType[] = ['cloze', 'choice', 'conjugation', 'builder', 'translation', 'vocab', 'dictation', 'speaking', 'truefalse', 'findmistake', 'matching', 'gist']
 
 /**
  * A lesson from the mistakes list: most-missed first, then the ones not seen for longest.
@@ -970,6 +992,7 @@ export function retryTasks(tasks: Task[], random: Random = Math.random): Task[] 
     if (task.kind === 'builder') return { ...task, tiles: shuffleTiles(task.expected, random) }
     if (task.kind === 'findmistake') return { ...task, options: shuffle(task.options, random) }
     if (task.kind === 'matching') return matchingTask(task.pairs.map((p) => p.word), random)
+    if (task.kind === 'gist') return gistTask(task.gist, random)
     return task
   })
 }
@@ -991,8 +1014,8 @@ function typed(text: string, expected: string, options: CheckOptions): Grade {
   return grade.correct ? grade : { ...grade, diff: diffWords(text, expected, options) }
 }
 
-/** Tasks that are answered once: Vyslovovanie has its own three recordings, a swipe is not tried twice. */
-const NO_RETRY: Task['kind'][] = ['speaking', 'truefalse', 'findmistake', 'matching']
+/** Tasks that are answered once: Vyslovovanie has its own three recordings, a swipe or a pick of four is not tried twice. */
+const NO_RETRY: Task['kind'][] = ['speaking', 'truefalse', 'findmistake', 'matching', 'gist']
 
 /** A wrong answer may be fixed and checked again; the task counts as wrong only when the learner gives up. */
 export function canRetry(task: Task): boolean {
@@ -1008,6 +1031,8 @@ function taskLevel(task: Task): Level {
       return task.word.level
     case 'matching':
       return task.pairs[0].word.level
+    case 'gist':
+      return task.gist.level
     default:
       return task.sentence.level
   }
@@ -1052,6 +1077,8 @@ export function gradeTask(task: Task, answer: Answer): Grade {
       const grade = exact(text.startsWith('m:') && wrong.length <= MATCHING_MAX_WRONG, expected)
       return wrong.length === 0 ? grade : { ...grade, misplaced: [...new Set(wrong)] }
     }
+    case 'gist':
+      return exact(text === '0', gistSummaries(task.gist)[0])
     case 'dictation':
       // "8" is what was heard as much as "ocho".
       return typed(spokenForm(text), task.sentence.es, { lookup: lookupForm })

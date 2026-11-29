@@ -1,0 +1,102 @@
+[
+  {
+    "id": "g201",
+    "en": "My boss asked me if I could work on Sunday. I told him I couldn't, because it was my grandmother's birthday. I thought he'd get angry, but he answered that it was no problem. In the end my coworker Luis covered my shift.",
+    "answer": "He didn't work on Sunday because of his grandma, the boss was fine and Luis covered.",
+    "distractors": [
+      "He had to work on Sunday because the boss refused him the day off.",
+      "He didn't work on Sunday because of his grandma and the boss got very angry.",
+      "He covered for his coworker Luis, who had his grandma's birthday party."
+    ]
+  },
+  {
+    "id": "g202",
+    "en": "When we got to the airport, the flight had already left. We had got the time wrong because my husband thought it left at four, not at two. The airline changed our ticket for one the next day, but we had to pay for a night in a hotel. Next time I'll check the tickets myself.",
+    "answer": "They missed the flight over the wrong time, flew next day and paid for a hotel.",
+    "distractors": [
+      "They missed the flight because of traffic, but the airline also paid for the hotel.",
+      "They got to the airport early because her husband mixed up the departure time.",
+      "They missed the flight, the ticket wasn't changed, so they took a bus."
+    ]
+  },
+  {
+    "id": "g203",
+    "en": "My younger sister wrote to me that she wants to study in Germany. My parents aren't very happy; they say it's dangerous for her to live so far away alone. I think it's a good idea and I promised to help her convince them. If she gets the scholarship, she'll leave in September.",
+    "answer": "Her sister wants to study in Germany; the parents worry, but the writer backs her.",
+    "distractors": [
+      "Her sister wants to study in Germany and the parents are thrilled.",
+      "Her sister already studies in Germany and wants to come home.",
+      "The parents want to send her sister to study in Germany, but she's afraid to go so far alone."
+    ]
+  },
+  {
+    "id": "g204",
+    "en": "The doctor told me I have high cholesterol. He recommended that I stop eating so much red meat and exercise at least three times a week. At first it seemed impossible, but I've been walking every morning for a month now. In two months I'll have to get another test.",
+    "answer": "The doctor advised changes for his cholesterol, and he's been walking every morning for a month.",
+    "distractors": [
+      "Because of his high cholesterol, the doctor banned all exercise and gave him pills instead.",
+      "The doctor said his cholesterol is fine and he can eat meat.",
+      "Because of high cholesterol he already had a second test and is healthy."
+    ]
+  },
+  {
+    "id": "g205",
+    "en": "We're looking for an apartment in Mexico City and it's very hard. The ones we like cost too much, and the cheap ones are miles from work. Yesterday we saw one in the Narvarte neighborhood that wasn't bad, although it has no elevator and it's on the fifth floor. If the owner lowers the rent a little, we'll take it.",
+    "answer": "They found a decent flat with no elevator and will take it if the rent drops.",
+    "distractors": [
+      "They found a cheap apartment near work and signed the lease right away.",
+      "They found a flat with an elevator in Narvarte, but the owner won't lower the rent, so they keep looking.",
+      "They're looking for a house to buy because renting in the city is too expensive."
+    ]
+  },
+  {
+    "id": "g206",
+    "en": "A month ago I deleted all the social media from my phone. The first few days I picked up my phone every five minutes without knowing why. Now I sleep better and read more, although sometimes I hear my friends' news late. I don't know if I'll go back, but for now I feel calm.",
+    "answer": "Without social media she sleeps better and reads more, though she misses some news.",
+    "distractors": [
+      "Without social media she didn't last a week and has already gone back.",
+      "Without social media she sleeps worse, because she misses her friends and keeps thinking of her phone.",
+      "Her friends talked her into deleting her social media."
+    ]
+  },
+  {
+    "id": "g207",
+    "en": "This year it hardly rained in the north of the country and many ranches ran out of water. My uncle, who has cows in Chihuahua, had to sell half of them because he couldn't feed them. He says that if the same thing happens next year, he'll have to close the ranch and look for work in the city. Experts say droughts will become more and more frequent.",
+    "answer": "Because of the drought her uncle sold half his cows and may have to close the ranch.",
+    "distractors": [
+      "Because of floods her uncle sold half his cows and has already closed the ranch.",
+      "Because of the drought her uncle bought more cows, since they were cheap.",
+      "Her uncle closed his ranch in the city and moved to Chihuahua."
+    ]
+  },
+  {
+    "id": "g208",
+    "en": "I bought a jacket online because it was on sale. When it arrived, I realized it was two sizes smaller than what I'd ordered. I wrote to the store and they replied that they'll refund my money as soon as they receive the jacket. The bad part is that I have to pay for the shipping.",
+    "answer": "His jacket came too small; he'll get a refund, but pays the shipping himself.",
+    "distractors": [
+      "His jacket came too small and the store refused to give his money back.",
+      "His jacket came in the right size but the wrong color, so they'll swap it.",
+      "His jacket came too small; the store will send a bigger one and pay shipping."
+    ]
+  },
+  {
+    "id": "g209",
+    "en": "Since January I've been studying English online with a teacher from Ireland. The classes are at seven in the morning, because for him it's already noon. At first it was hard for me to wake up, but now it's my favorite part of the day. My goal is to be able to do a job interview in English in December.",
+    "answer": "He's come to love his early English classes with an Irishman and aims for an interview.",
+    "distractors": [
+      "He doesn't enjoy his early English classes with an Irishman and wants to quit before December.",
+      "He takes evening English classes in Ireland, where he moved for work.",
+      "He teaches English to an Irish student who has an interview in December."
+    ]
+  },
+  {
+    "id": "g210",
+    "en": "Last night the upstairs neighbors had a party until three in the morning. I couldn't sleep, so today I left them a very friendly note on the door. An hour ago they rang the bell: they apologized and gave me a cake. I think next time they'll invite me to the party.",
+    "answer": "The neighbors were noisy, but after a kind note they apologized and brought a cake.",
+    "distractors": [
+      "The neighbors were noisy, and after his note they got offended, so now they don't greet him.",
+      "The neighbors invited him to the party, but he couldn't come because he was asleep.",
+      "The neighbors left him a note because he had a loud party at night."
+    ]
+  }
+]

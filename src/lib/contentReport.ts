@@ -3,7 +3,7 @@ import { personLabel, TENSE_LABELS } from './conjugate'
 import { dayKey } from './dates'
 import { getLanguage, type Language } from './language'
 import type { ExerciseType, Task } from './lesson'
-import { sentenceTranslation, wordTranslations } from './localized'
+import { gistSummaries, gistTranslation, sentenceTranslation, wordTranslations } from './localized'
 
 // "Nahlásiť chybu" (docs/superpowers/specs/2026-10-25-content-reports-design.md): what a report names, and sending
 // it to api/report.ts. Anonymous: no account, nothing about the learner but what they chose and wrote.
@@ -12,10 +12,10 @@ export type ReportReason = 'spanish' | 'translation' | 'answer' | 'other'
 export const REPORT_REASONS: ReportReason[] = ['spanish', 'translation', 'answer', 'other']
 
 /** The server's pattern for a target (api/report.ts). */
-export const TARGET_PATTERN = /^(sentence|word|verb):[a-z0-9ñ-]{1,60}$/
+export const TARGET_PATTERN = /^(sentence|word|verb|gist):[a-z0-9ñ-]{1,60}$/
 
 export interface ReportSubject {
-  target: string // sentence:s001, word:casa, verb:tener
+  target: string // sentence:s001, word:casa, verb:tener, gist:g001
   detail: string // cloze index, verb form (preterito:yo), vocab direction
   exercise: ExerciseType | 'word'
   shown: { es: string; translation: string } // as on screen
@@ -73,6 +73,8 @@ export function taskSubject(task: Task): ReportSubject {
       return { target: `sentence:${task.sentence.id}`, detail: '', exercise: task.kind, shown: sentenceShown(task.sentence) }
     case 'vocab':
       return { target: `word:${task.word.id}`, detail: task.direction, exercise: 'vocab', shown: wordShown(task.word) }
+    case 'gist':
+      return { target: `gist:${task.gist.id}`, detail: '', exercise: 'gist', shown: { es: task.gist.es, translation: gistTranslation(task.gist) } }
     case 'conjugation':
       return {
         target: `verb:${task.verb.id}`,
@@ -95,6 +97,8 @@ export function learnerAnswerText(task: Task, answer: string | string[]): string
     const wrong = new Set(answer.slice(2).split(','))
     return task.pairs.filter((p) => wrong.has(p.word.id)).map((p) => p.es).join(', ')
   }
+  // "2": the summary picked.
+  if (task.kind === 'gist' && typeof answer === 'string') return gistSummaries(task.gist)[Number(answer)] ?? ''
   if (task.kind === 'builder' && Array.isArray(answer)) {
     return answer
       .map((id) => task.tiles.find((t) => t.id === id)?.text ?? '')
