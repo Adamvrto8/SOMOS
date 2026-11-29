@@ -723,6 +723,8 @@ export const sk = {
 
     task: {
       missingWordLabel: 'Chýbajúce slovo',
+      gistText: 'Text na čítanie',
+      gistOptions: 'Zhrnutia',
       typeWord: 'Napíš slovo…',
       reflexiveHint: 'zvratné sloveso – nezabudni na me / te / se…',
       verbForm: 'Tvar slovesa',

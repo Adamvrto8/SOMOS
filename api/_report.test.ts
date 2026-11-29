@@ -35,6 +35,7 @@ describe('parseReport', () => {
     expect(parseReport({ ...REPORT, target: 'word:papa-2', detail: '', exercise: 'word', reason: 'translation', note: '' })).not.toBeNull()
     expect(parseReport({ ...REPORT, target: 'verb:levantarse', detail: 'preterito:yo', exercise: 'conjugation', reason: 'answer', answer: 'me levante' })).not.toBeNull()
     expect(parseReport({ ...REPORT, target: 'word:casa', detail: 'sk-es', exercise: 'vocab', reason: 'other' })).not.toBeNull()
+    expect(parseReport({ ...REPORT, target: 'gist:g001', detail: '', exercise: 'gist', reason: 'translation', note: '' })).not.toBeNull()
     // Verb ids are infinitives: extrañar, bañarse.
     expect(parseReport({ ...REPORT, target: 'verb:extrañar', detail: 'presente:yo', exercise: 'conjugation' })).not.toBeNull()
   })

@@ -1,5 +1,5 @@
-import { Blocks, BookOpen, Headphones, Languages, Link2, ListChecks, Mic, PencilLine, Repeat2, SearchCheck, ThumbsUp, type LucideIcon } from 'lucide-react'
-import { topicById } from '../../data'
+import { Blocks, BookOpen, BookOpenText, Headphones, Languages, Link2, ListChecks, Mic, PencilLine, Repeat2, SearchCheck, ThumbsUp, type LucideIcon } from 'lucide-react'
+import { gists, topicById } from '../../data'
 import type { Level } from '../../data/types'
 import { t } from '../../i18n'
 import { TABLE_TENSES, TENSE_LABELS, type TableTense } from '../../lib/conjugate'
@@ -47,6 +47,8 @@ export const EXERCISES: ExerciseInfo[] = [
   exercise('truefalse', ThumbsUp),
   exercise('findmistake', SearchCheck),
   exercise('matching', Link2),
+  // No texts under the Spain variant: no card.
+  ...(gists.length > 0 ? [exercise('gist', BookOpenText)] : []),
 ]
 
 export const exerciseInfo = (type: ExerciseType) => EXERCISES.find((e) => e.type === type)!

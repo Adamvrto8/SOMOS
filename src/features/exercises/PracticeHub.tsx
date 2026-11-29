@@ -138,7 +138,7 @@ function ExerciseList() {
       </div>
       {!editing && (
         <div role="group" aria-label={text.skills.label} className="mb-3 flex flex-wrap gap-2">
-          {(['all', ...SKILLS] as const).map((s) => (
+          {(['all', ...SKILLS.filter((s) => EXERCISES.some((e) => SKILL_OF[e.type] === s))] as const).map((s) => (
             <Chip key={s} selected={skill === s} onClick={() => setPracticeSkill(s)}>
               {text.skills[s]}
             </Chip>

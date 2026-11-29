@@ -1,6 +1,6 @@
 // e2e/exercise-types.spec.ts
 import { expect, test } from '@playwright/test'
-import { button, sentences, status, swipe, words } from './helpers.ts'
+import { button, gists, sentences, status, swipe, words } from './helpers.ts'
 
 const lesson = (type: string) => `/practice/lesson?type=${type}&topic=all&level=A1&lesson=1`
 const PUNCTUATION = /^[¿?¡!.,;:]$/
@@ -144,5 +144,34 @@ test.describe('priraďovanie', () => {
     await expect(status(page)).toContainText('Nesprávne')
     await expect(status(page)).toContainText('Pomýlil si sa pri')
     await button(page, 'Pokračovať').tap()
+  })
+})
+
+test.describe('porozumenie textu', () => {
+  /** The text on screen and its data. */
+  async function shownGist(page: import('@playwright/test').Page) {
+    const text = page.getByRole('group', { name: 'Text na čítanie' })
+    await expect(text).toBeVisible()
+    const shown = await text.locator('p[lang="es"]').innerText()
+    return gists.find((g) => g.es === shown)!
+  }
+
+  test('pick the summary that fits, then the translation of the text', async ({ page }) => {
+    await page.goto(lesson('gist'))
+    const gist = await shownGist(page)
+    await expect(page.getByRole('radiogroup', { name: 'Zhrnutia' }).getByRole('radio')).toHaveCount(4)
+    await page.getByRole('radio', { name: gist.answer }).click()
+    await button(page, 'Skontrolovať').click()
+    await expect(status(page)).toContainText(gist.answer)
+    await expect(status(page)).toContainText(gist.sk)
+  })
+
+  test('a wrong pick is wrong at once, with no second try', async ({ page }) => {
+    await page.goto(lesson('gist'))
+    const gist = await shownGist(page)
+    await page.getByRole('radio', { name: gist.distractors[0] }).click()
+    await button(page, 'Skontrolovať').click()
+    await expect(status(page)).toContainText('Správna odpoveď')
+    await expect(status(page)).toContainText(gist.answer)
   })
 })

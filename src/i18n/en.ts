@@ -660,6 +660,8 @@ export const en: Dictionary = {
 
     task: {
       missingWordLabel: 'Missing word',
+      gistText: 'Text to read',
+      gistOptions: 'Summaries',
       typeWord: 'Type the word…',
       reflexiveHint: 'reflexive verb – remember me / te / se…',
       verbForm: 'Verb form',

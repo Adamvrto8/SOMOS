@@ -8,7 +8,7 @@ import type { Verdict } from '../../lib/checkAnswer'
 import { personLabel, TENSE_LABELS } from '../../lib/conjugate'
 import { getLanguage, type Language } from '../../lib/language'
 import type { Grade, Task } from '../../lib/lesson'
-import { sentenceTranslation, wordTranslations } from '../../lib/localized'
+import { gistSummaries, gistTranslation, sentenceTranslation, wordTranslations } from '../../lib/localized'
 import { taskSubject } from '../../lib/contentReport'
 import { ReportButton } from '../report/ReportButton'
 import { SaveButton } from '../word/SaveButton'
@@ -47,6 +47,9 @@ function reference(task: Task): Reference {
       }
     case 'matching':
       return { correct: task.pairs.map((p) => `${p.es} = ${p.sk}`).join('\n'), correctLang: 'es' }
+    case 'gist':
+      // The summary that fits, then the whole text translated: what it meant.
+      return { correct: gistSummaries(task.gist)[0], correctLang: getLanguage(), detail: gistTranslation(task.gist), detailLang: getLanguage() }
     case 'builder':
     case 'translation':
     case 'dictation':
@@ -140,9 +143,9 @@ export function FeedbackSheet({ task, grade, onContinue, onOverride, mistakeChoi
   }
   if (!grade.correct) notes.push(<>{mistakeChoice ? text.staysInMistakes : text.savedToMistakes}</>)
 
-  // ⭐ saves the verb or vocab word, the whole sentence otherwise.
+  // ⭐ saves the verb or vocab word, the whole sentence otherwise; a short text is no item of the archive.
   const star =
-    task.kind === 'matching'
+    task.kind === 'matching' || task.kind === 'gist'
       ? null
       : task.kind === 'conjugation'
         ? ({ type: 'word', id: wordIdByVerb.get(task.verb.id) ?? task.verb.id } as const)

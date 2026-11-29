@@ -21,6 +21,7 @@ const taskTopics = (task: Task): string[] => {
   if (task.kind === 'conjugation') return []
   if (task.kind === 'vocab') return task.word.topics
   if (task.kind === 'matching') return matchingTopics(task)
+  if (task.kind === 'gist') return task.gist.topics
   return task.sentence.topics
 }
 

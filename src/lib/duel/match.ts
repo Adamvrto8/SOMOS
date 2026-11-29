@@ -34,6 +34,9 @@ export function inBothVariants(task: Task): boolean {
       return !variantOnly.words.has(task.word.id)
     case 'matching':
       return task.pairs.every((p) => !variantOnly.words.has(p.word.id))
+    case 'gist':
+      // Short texts are Mexico's only (the Spain variant has none).
+      return false
     default:
       return !variantOnly.sentence(task.sentence.id)
   }
