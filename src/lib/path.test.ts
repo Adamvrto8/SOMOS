@@ -211,6 +211,23 @@ describe('path state', () => {
     expect(nextStep(walked)?.unit.unit).toBe(first)
   })
 
+  it('goes on with a unit begun below the start level, not with the start level', () => {
+    // A1 begun, then the welcome (shown again) set B1: the path stays in the A1 unit.
+    const begun = pathState(pathUnits, doneSteps(second, unitSteps(second).slice(0, 1)), (key) => key === testKey(unitTest(first)), 'B1')
+    expect(begun[1].started).toBe(true)
+    expect(nextStep(begun, null)).toMatchObject({ unit: { unit: second }, index: 1 })
+  })
+
+  it('goes on from the unit played last: that one, or the first not done after it', () => {
+    const states = pathState(pathUnits, {}, (key) => key === testKey(unitTest(first)) || key === testKey(unitTest(second)), 'B1')
+    expect(nextStep(states, second.id)?.unit.unit).toBe(pathUnits[2])
+    expect(nextStep(states, first.id)?.unit.unit).toBe(pathUnits[2])
+    const b1 = pathUnits.find((u) => u.level === 'B1')!
+    expect(nextStep(states, b1.id)?.unit.unit).toBe(b1)
+    // A unit no longer in the path is left out.
+    expect(nextStep(pathState(pathUnits, {}, none), 'gone-unit')?.unit.unit).toBe(first)
+  })
+
   it('knows the unit whose own test a test is', () => {
     const states = pathState(pathUnits, {}, none)
     expect(unitOfTest(states, 'food:A1:2')?.unit.id).toBe('a1-food-2')

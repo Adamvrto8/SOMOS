@@ -289,6 +289,16 @@ test('the exercises in Cvičiť: by the last played, or arranged by hand and kep
   await expect(button(page, 'Moje')).toHaveCount(0)
 })
 
+test('Naposledy in Cvičiť: the exercise whose lesson was opened last on top, Cesta does not move it', async ({ page }) => {
+  await page.goto('/practice/lesson?type=conjugation&tense=all&level=A1&lesson=1')
+  await expect(page.getByRole('progressbar').first()).toBeVisible()
+  // A step of Cesta asks other types (vocab) after it: the order stays.
+  await page.goto('/practice/lesson?path=a1-greetings-1&step=words')
+  await expect(page.getByRole('progressbar').first()).toBeVisible()
+  await page.goto('/practice')
+  await expect(page.getByRole('region', { name: 'Cvičenia' }).getByRole('listitem').first()).toContainText('Časovanie')
+})
+
 test('the skill chips in Cvičiť filter the exercises, are kept and step aside while arranging', async ({ page }) => {
   await page.goto('/practice')
   const list = page.getByRole('region', { name: 'Cvičenia' })

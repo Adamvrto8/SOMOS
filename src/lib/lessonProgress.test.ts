@@ -1,14 +1,18 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import {
   getFirstUnpassedLesson,
+  getLastPathUnit,
   getLessonRecord,
   isLessonUnlocked,
+  lastOpenedLessons,
   lessonKey,
   mergeProgression,
   parseProgression,
   passThreshold,
   progressionGroup,
   recordLessonAttempt,
+  rememberActiveLesson,
+  rememberPathUnit,
   resetProgressionForTesting,
   resumeLesson,
 } from './lessonProgress'
@@ -36,6 +40,21 @@ describe('lessonProgress', () => {
   beforeEach(() => {
     storage.clear()
     resetProgressionForTesting()
+  })
+
+  it('knows when each exercise was last opened as its own lesson, and the unit of the path played last', () => {
+    vi.spyOn(Date, 'now').mockReturnValueOnce(1000).mockReturnValueOnce(2000)
+    rememberActiveLesson('conjugation', 'preterito', 2)
+    rememberActiveLesson('cloze', 'food', 1, 'A1')
+    expect(lastOpenedLessons()).toEqual(new Map([['conjugation', 1000], ['cloze', 2000]]))
+    expect(getLastPathUnit()).toBeNull()
+    rememberPathUnit('a1-food-2')
+    expect(getLastPathUnit()).toBe('a1-food-2')
+    // Signing out forgets both.
+    resetProgressionForTesting()
+    expect(lastOpenedLessons().size).toBe(0)
+    expect(getLastPathUnit()).toBeNull()
+    vi.restoreAllMocks()
   })
 
   it('calculates 80% pass threshold (at least 8/10)', () => {

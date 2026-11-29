@@ -113,8 +113,10 @@ function saveMap(next: LessonProgressionMap) {
 export function clearLessonProgress(): void {
   progressionMap = {}
   activeStore = {}
+  lastPathUnit = null
   safeSetItem(STORAGE_KEY, '{}')
   safeSetItem(ACTIVE_KEY, '{}')
+  safeSetItem(PATH_KEY, '')
   notifyListeners()
 }
 
@@ -296,6 +298,32 @@ export function getLastActiveLesson(): (ActiveLessonInfo & { type: ExerciseType 
     if (!last || (entry.at ?? 0) > (last.at ?? 0)) last = { ...entry, type }
   }
   return last
+}
+
+// ---------- the unit of the path played last ----------
+
+const PATH_KEY = 'somos-path-last'
+let lastPathUnit: string | null = safeGetItem(PATH_KEY) || null
+
+/** A step or the test of a unit of the path was begun: Cesta goes on from there (src/lib/path.ts nextStep). */
+export function rememberPathUnit(unitId: string): void {
+  lastPathUnit = unitId
+  safeSetItem(PATH_KEY, unitId)
+}
+
+/** The id of the unit of the path played last on this device, null before any. */
+export const getLastPathUnit = (): string | null => lastPathUnit
+
+/**
+ * When each exercise type's numbered lesson was last opened, for the order "Naposledy" in Cvičiť. Only lessons
+ * of the exercise itself: a task of the type in Cesta, Zmiešané cvičenie, a test or a duel does not move it.
+ */
+export function lastOpenedLessons(): Map<ExerciseType, number> {
+  const out = new Map<ExerciseType, number>()
+  for (const [type, entry] of Object.entries(activeStore) as [ExerciseType, ActiveLessonInfo | undefined][]) {
+    if (typeof entry?.at === 'number') out.set(type, entry.at)
+  }
+  return out
 }
 
 /** The numbered lesson of an exercise type played last; undefined when it was never played. */

@@ -1,4 +1,3 @@
-import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowDown, ArrowUp, Award, BookOpen, ChevronRight, Dumbbell, Play, Shuffle, Swords, type LucideIcon } from 'lucide-react'
 import { useState } from 'react'
 import { Link } from 'react-router'
@@ -6,11 +5,10 @@ import { useT } from '../../i18n'
 import { Button } from '../../components/Button'
 import { Chip } from '../../components/Chip'
 import type { Level } from '../../data/types'
-import { loadLastPlayed } from '../../lib/attempts'
 import type { TableTense } from '../../lib/conjugate'
-import { EXERCISE_TYPES, moveExercise, orderExercises, setExerciseOrder, useExerciseOrder, type ExerciseOrderMode } from '../../lib/exerciseOrder'
+import { moveExercise, orderExercises, setExerciseOrder, useExerciseOrder, type ExerciseOrderMode } from '../../lib/exerciseOrder'
 import { getNumberedLessonCount, type ExerciseType, type LessonFilter } from '../../lib/lesson'
-import { getLessonRecord, getRememberedLesson, progressionGroup, useLessonProgression, type LessonProgressionMap } from '../../lib/lessonProgress'
+import { getLessonRecord, getRememberedLesson, lastOpenedLessons, progressionGroup, useLessonProgression, type LessonProgressionMap } from '../../lib/lessonProgress'
 import { duelsAvailable } from '../../lib/duel/backend'
 import { useMistakes } from '../../lib/mistakes'
 import { useOnboarding } from '../../lib/onboarding'
@@ -93,15 +91,13 @@ function ExerciseList() {
   const text = useT().practice
   const progression = useLessonProgression()
   const order = useExerciseOrder()
-  const lastPlayed = useLiveQuery(() => loadLastPlayed(EXERCISE_TYPES), [])
   const skill = usePracticeSkill()
   const [editing, setEditing] = useState(false)
-  // By recency the list waits for the attempts, so it does not jump into place.
-  if (order.mode === 'recent' && !lastPlayed) return null
+  // "Naposledy": the exercise whose own lesson was opened last on top, so it goes on right there.
   const shown = orderExercises(
     EXERCISES.map((e) => e.type),
     order,
-    lastPlayed ?? new Map(),
+    lastOpenedLessons(),
   )
 
   const pick = (mode: ExerciseOrderMode) => {

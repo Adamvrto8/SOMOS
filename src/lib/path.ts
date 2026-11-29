@@ -19,7 +19,7 @@ import {
   type Grade,
   type Task,
 } from './lesson'
-import { useLessonProgression, type LessonProgressionMap } from './lessonProgress'
+import { getLastPathUnit, useLessonProgression, type LessonProgressionMap } from './lessonProgress'
 import { localizedTip, topicName } from './localized'
 import { getOnboarding, MOTIVATIONS, useOnboarding, type OnboardingState } from './onboarding'
 import { orderedUnits, pathUnitById, pathUnits, unitMaterial, type PathUnit } from './pathUnits'
@@ -394,6 +394,8 @@ export interface UnitState {
   unlocked: boolean
   /** Of a level below the one the learner started at (the welcome): open, but not where the path goes on. */
   belowStart: boolean
+  /** A step of it was played (passed or not). */
+  started: boolean
 }
 
 /**
@@ -410,6 +412,8 @@ export function pathState(
 ): UnitState[] {
   const out: UnitState[] = []
   const start = units.findIndex((unit) => unit.level === startLevel)
+  // "path:a1-food-1:words" → a1-food-1
+  const started = new Set(Object.keys(progression).flatMap((key) => (key.startsWith('path:') ? [key.split(':')[1]] : [])))
   units.forEach((unit, i) => {
     const belowStart = LEVEL_ORDER.indexOf(unit.level) < LEVEL_ORDER.indexOf(startLevel)
     const unlocked = i === 0 || i === start || belowStart || out[i - 1].done
@@ -434,6 +438,7 @@ export function pathState(
       done,
       unlocked,
       belowStart,
+      started: started.has(unit.id),
     })
   })
   return out
@@ -446,11 +451,18 @@ export interface NextStep {
 }
 
 /**
- * The first step not done of the first unit not done, from the learner's start level on (then the
- * levels below it); undefined once the path is walked.
+ * The first step not done of the unit to go on with; undefined once the path is walked. That unit is the one
+ * played last (`last`, this device), or once it is done the first not done after it; without one, a unit begun
+ * and not finished (another device); else the first unit not done from the start level on, then below it.
+ * The start level only says where a new learner begins: it never pulls a learner away from a unit begun.
  */
-export function nextStep(states: readonly UnitState[]): NextStep | undefined {
-  const unit = states.find((u) => !u.done && !u.belowStart) ?? states.find((u) => !u.done)
+export function nextStep(states: readonly UnitState[], last: string | null = getLastPathUnit()): NextStep | undefined {
+  const at = last ? states.findIndex((u) => u.unit.id === last && u.unlocked) : -1
+  const unit =
+    (at >= 0 ? states.slice(at).find((u) => !u.done) : undefined) ??
+    states.find((u) => u.started && u.unlocked && !u.done) ??
+    states.find((u) => !u.done && !u.belowStart) ??
+    states.find((u) => !u.done)
   if (!unit) return undefined
   const index = unit.steps.findIndex((s) => !s.done && s.unlocked)
   return index < 0 ? undefined : { unit, step: unit.steps[index], index }

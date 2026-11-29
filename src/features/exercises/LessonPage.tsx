@@ -33,6 +33,7 @@ import {
   recordLessonAttempt,
   recordProgressAttempt,
   rememberActiveLesson,
+  rememberPathUnit,
   resumeLesson,
   useLessonProgression,
   type LessonRecord,
@@ -236,6 +237,7 @@ export function LessonPage() {
       }
     })
     if (lessonNumber !== undefined) rememberActiveLesson(filter.type, rawGroup, lessonNumber, filter.level)
+    if (pathStep) rememberPathUnit(pathStep.unit.id)
     return () => {
       active = false
     }
