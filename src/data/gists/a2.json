@@ -11,5 +11,122 @@
       "Na trh pôjdu až v sobotu, lebo chcú kúpiť mangá a papáje.",
       "Na trhu bolo prázdno, tak nekúpili nič a vrátili sa pešo."
     ]
+  },
+  {
+    "id": "g102",
+    "es": "El mes pasado fuimos a Cancún en avión. El hotel estaba muy cerca del mar, pero llovió casi toda la semana. Al final pasamos muchas horas en el centro comercial y casi no nadamos.",
+    "sk": "Minulý mesiac sme leteli do Cancúnu. Hotel bol veľmi blízko mora, ale skoro celý týždeň pršalo. Nakoniec sme strávili veľa hodín v nákupnom centre a skoro sme neplávali.",
+    "level": "A2",
+    "topics": ["travel", "weather"],
+    "answer": "Pri mori v Cancúne celý týždeň pršalo, tak skoro neplávali.",
+    "distractors": [
+      "V Cancúne bolo celý týždeň slnečno, tak každý deň plávali.",
+      "Hotel v Cancúne bol ďaleko od mora, tak chodili len do centra.",
+      "Do Cancúnu idú budúci mesiac a chcú veľa plávať."
+    ]
+  },
+  {
+    "id": "g103",
+    "es": "Cuando era niña, vivía con mis abuelos en una casa grande en Puebla. La casa tenía un patio con un árbol de limones. Cada tarde jugaba ahí con mis primos. Ahora vivo en un departamento pequeño y extraño mucho ese patio.",
+    "sk": "Keď som bola malá, bývala som so starými rodičmi vo veľkom dome v Pueble. Dom mal dvor s citrónovníkom. Každé popoludnie som sa tam hrala s bratrancami. Teraz bývam v malom byte a ten dvor mi veľmi chýba.",
+    "level": "A2",
+    "topics": ["home", "family"],
+    "answer": "V detstve sa hrávala na dvore u starých rodičov a teraz jej chýba.",
+    "distractors": [
+      "V detstve bývala v malom byte a teraz má dom s dvorom.",
+      "Starí rodičia jej teraz chýbajú, lebo sa presťahovali do bytu.",
+      "V detstve bývala u starých rodičov, ale na dvore sa nesmela hrať."
+    ]
+  },
+  {
+    "id": "g104",
+    "es": "Ayer fue mi primer día en la oficina. Llegué tarde porque el metro se descompuso, y estaba muy nerviosa. Pero mi jefa fue muy amable y mis compañeros me invitaron a comer.",
+    "sk": "Včera bol môj prvý deň v kancelárii. Prišla som neskoro, lebo sa pokazilo metro, a bola som veľmi nervózna. Ale šéfka bola veľmi milá a kolegovia ma pozvali na obed.",
+    "level": "A2",
+    "topics": ["work"],
+    "answer": "Prvý deň v práci prišla neskoro, ale všetci ju prijali milo.",
+    "distractors": [
+      "Prvý deň v práci prišla načas, ale šéfka bola nepríjemná.",
+      "Prvý deň v práci prišla neskoro a šéfka sa na ňu nahnevala.",
+      "Prvý deň v škole sa pokazilo metro, tak zostala doma."
+    ]
+  },
+  {
+    "id": "g105",
+    "es": "Hace una semana mi hijo se cayó de la bicicleta y se rompió el brazo. Lloró mucho en el hospital, pero el doctor le puso un yeso azul. Ahora todos sus amigos quieren escribir su nombre en el yeso, y él está muy contento.",
+    "sk": "Pred týždňom syn spadol z bicykla a zlomil si ruku. V nemocnici veľa plakal, ale lekár mu dal modrú sadru. Teraz mu všetci kamaráti chcú na sadru napísať svoje meno a on je veľmi spokojný.",
+    "level": "A2",
+    "topics": ["health", "body", "emotions"],
+    "answer": "Syn si zlomil ruku, no teraz ho teší, že mu kamaráti píšu na sadru.",
+    "distractors": [
+      "Syn si zlomil ruku a teraz je smutný, lebo nemôže za kamarátmi.",
+      "Syn spadol z bicykla, ale lekár povedal, že ruka nie je zlomená.",
+      "Kamarát si zlomil ruku a syn mu napísal meno na sadru."
+    ]
+  },
+  {
+    "id": "g106",
+    "es": "En la prepa tenía un maestro de historia muy estricto. Nadie hablaba en su clase y siempre nos dejaba mucha tarea. Al principio no me caía bien, pero gracias a él empecé a leer mucho.",
+    "sk": "Na strednej som mal veľmi prísneho učiteľa dejepisu. Na jeho hodine nikto nehovoril a vždy nám dával veľa úloh. Spočiatku som ho nemal rád, ale vďaka nemu som začal veľa čítať.",
+    "level": "A2",
+    "topics": ["school"],
+    "answer": "Prísny učiteľ mu spočiatku nesedel, ale naučil ho rád čítať.",
+    "distractors": [
+      "Prísny učiteľ mu spočiatku nesedel a čítanie ho prestalo baviť.",
+      "Učiteľ dejepisu bol veľmi mierny a nikdy nedával úlohy.",
+      "Učiteľ ho mal rád, lebo na hodinách veľa rozprával."
+    ]
+  },
+  {
+    "id": "g107",
+    "es": "Mi colonia cambió mucho en los últimos años. Antes había una panadería y una papelería en la esquina; ahora hay un café caro y una tienda de celulares. Los vecinos dicen que el barrio está más bonito, pero también más caro.",
+    "sk": "Moja štvrť sa za posledné roky veľmi zmenila. Predtým bola na rohu pekáreň a papiernictvo; teraz je tam drahá kaviareň a predajňa mobilov. Susedia hovoria, že štvrť je krajšia, ale aj drahšia.",
+    "level": "A2",
+    "topics": ["city", "shopping"],
+    "answer": "Štvrť sa zmenila: je krajšia, ale staré obchody nahradili drahšie.",
+    "distractors": [
+      "Štvrť sa vôbec nezmenila a pekáreň je stále na rohu.",
+      "Štvrť sa zmenila a susedia hovoria, že je teraz lacnejšia.",
+      "Na rohu zavreli kaviareň a otvorili pekáreň a papiernictvo."
+    ]
+  },
+  {
+    "id": "g108",
+    "es": "El sábado fui a mi primera clase de salsa. No conocía a nadie y bailé bastante mal, pero me divertí mucho. Ya me inscribí para todo el mes.",
+    "sk": "V sobotu som bola na prvej hodine salsy. Nikoho som nepoznala a tancovala som dosť zle, ale veľmi som sa zabavila. Už som sa prihlásila na celý mesiac.",
+    "level": "A2",
+    "topics": ["hobbies", "emotions"],
+    "answer": "Na prvej hodine salsy tancovala zle, ale bavilo ju to a pokračuje.",
+    "distractors": [
+      "Na prvej hodine salsy tancovala zle, tak sa už nevráti.",
+      "Na hodinu salsy išla s kamarátkou a tancovala výborne.",
+      "Na hodinu salsy sa prihlásila, ale v sobotu nešla."
+    ]
+  },
+  {
+    "id": "g109",
+    "es": "Para hacer agua de jamaica, hierve un litro de agua con flores de jamaica. Después, deja el agua en el refri una hora. Ponle azúcar y sírvela con mucho hielo. Mi abuela siempre la preparaba los domingos.",
+    "sk": "Na ibištekový nápoj zovri liter vody s kvetmi ibišteka. Potom nechaj vodu hodinu v chladničke. Pridaj cukor a podávaj s veľa ľadom. Stará mama ho vždy pripravovala v nedeľu.",
+    "level": "A2",
+    "topics": ["food", "family"],
+    "answer": "Recept na studený ibištekový nápoj, ktorý babka robievala v nedeľu.",
+    "distractors": [
+      "Recept na horúci ibištekový čaj, ktorý sa pije hneď bez cukru.",
+      "Babka v nedeľu kupovala ibištekový nápoj na trhu.",
+      "Recept na limonádu, ktorá musí byť cez noc v chladničke."
+    ]
+  },
+  {
+    "id": "g110",
+    "es": "Esta mañana no sonó mi alarma porque el celular se quedó sin batería. Me desperté a las nueve y salí corriendo sin desayunar. Llegué a la junta diez minutos tarde, y nadie dijo nada.",
+    "sk": "Dnes ráno mi nezazvonil budík, lebo sa mobil vybil. Zobudil som sa o deviatej a vybehol som bez raňajok. Na poradu som prišiel o desať minút neskôr a nikto nič nepovedal.",
+    "level": "A2",
+    "topics": ["time", "tech", "work"],
+    "answer": "Vybitý mobil ho nezobudil, prišiel neskoro, ale nikomu to nevadilo.",
+    "distractors": [
+      "Vybitý mobil ho nezobudil a šéf sa na porade veľmi hneval.",
+      "Budík zazvonil o deviatej, tak sa stihol v pokoji naraňajkovať.",
+      "Zobudil sa načas, ale mobil sa mu pokazil cestou na poradu."
+    ]
   }
 ]

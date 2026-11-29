@@ -8,5 +8,95 @@
       "Her friend is sick and she'll send her the homework tonight.",
       "She's fine, she just doesn't feel like going to school today."
     ]
+  },
+  {
+    "id": "g002",
+    "en": "My brother Diego is twenty and lives with us. He always eats in the kitchen and never washes the dishes. My mom is a bit tired of it.",
+    "answer": "Her brother lives at home, never does the dishes, and mom isn't happy about it.",
+    "distractors": [
+      "Her brother lives alone and mom goes over to wash his dishes.",
+      "Her brother always does the dishes and mom is delighted with him.",
+      "Mom is tired because her brother works a lot in a restaurant."
+    ]
+  },
+  {
+    "id": "g003",
+    "en": "It's raining a lot in Guadalajara today. Lucía wants to go to the park with her dog, but she's going to watch a movie at home.",
+    "answer": "It's raining, so Lucía stays home with a movie instead of the park.",
+    "distractors": [
+      "It's sunny, so Lucía goes to the park with her dog.",
+      "It's raining, but Lucía goes to the park with her dog anyway.",
+      "It's raining, so Lucía takes her dog to the cinema."
+    ]
+  },
+  {
+    "id": "g004",
+    "en": "On the corner by my house there's a taco stand. Tacos al pastor cost fifteen pesos and they're really good. There are always lots of people at night.",
+    "answer": "Near the house there's a popular, cheap stand with good tacos.",
+    "distractors": [
+      "Near the house there's an expensive restaurant that's empty at night.",
+      "Near the house there's a taco stand, but it's always closed at night.",
+      "The taco stand is far away and its tacos aren't good."
+    ]
+  },
+  {
+    "id": "g005",
+    "en": "My dad works in a hospital. He starts at six in the morning and comes home at three in the afternoon. That's why he has lunch with us every day.",
+    "answer": "Dad starts early at the hospital, so he can have lunch with the family.",
+    "distractors": [
+      "Dad works at the hospital until night, so he never has lunch with them.",
+      "Dad starts early at a school, so he has lunch at work.",
+      "Dad only works at the hospital on weekends and is home otherwise."
+    ]
+  },
+  {
+    "id": "g006",
+    "en": "I need new shoes for my cousin's wedding. The black ones are very pretty, but they cost a lot. I'm going to buy brown ones, which are cheaper.",
+    "answer": "For the wedding she'll buy cheaper brown shoes instead of pricey black ones.",
+    "distractors": [
+      "For the wedding she'll buy pricey black shoes because they're prettier.",
+      "For the wedding she'll buy brown shoes because the black ones are sold out.",
+      "Her cousin is buying new brown shoes for the wedding."
+    ]
+  },
+  {
+    "id": "g007",
+    "en": "Hi! My name is Kevin and I'm from Canada. I'm in Oaxaca for two weeks and I'm learning Spanish at a school downtown.",
+    "answer": "Kevin from Canada is in Oaxaca for two weeks, learning Spanish.",
+    "distractors": [
+      "Kevin from Oaxaca is studying English in Canada for two weeks.",
+      "Kevin from Canada is teaching English at a school in Oaxaca for two weeks.",
+      "Kevin from Canada has lived in Oaxaca for two years and works there."
+    ]
+  },
+  {
+    "id": "g008",
+    "en": "My back hurts a lot because I work at the computer all day. The doctor says I need to walk more and rest a little.",
+    "answer": "His back hurts from computer work, and the doctor tells him to walk more.",
+    "distractors": [
+      "His back hurts from running, and the doctor tells him to walk less.",
+      "His head hurts from the computer, and the doctor tells him to sleep.",
+      "His back hurts from computer work, but the doctor says nothing is wrong."
+    ]
+  },
+  {
+    "id": "g009",
+    "en": "On Sundays my grandpa and I ride our bikes to the woods. He's seventy, but he always gets there first. I can never beat him!",
+    "answer": "They ride bikes to the woods and grandpa is always faster.",
+    "distractors": [
+      "They ride bikes to the woods and grandpa always falls behind.",
+      "They walk to the woods on Sundays because grandpa has no bike.",
+      "Grandpa rides to the woods alone because his grandson has no time."
+    ]
+  },
+  {
+    "id": "g010",
+    "en": "My new phone costs four thousand pesos. It has a very good camera, but the battery doesn't last long. I have to charge it twice a day.",
+    "answer": "The new phone takes good photos, but needs charging twice a day.",
+    "distractors": [
+      "The new phone takes bad photos, but the battery lasts several days.",
+      "The new phone takes good photos and only needs charging once a week.",
+      "He wants a four-thousand-peso phone because his old one takes bad photos."
+    ]
   }
 ]

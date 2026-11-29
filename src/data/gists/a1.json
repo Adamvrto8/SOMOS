@@ -11,5 +11,122 @@
       "Kamarátka je chorá a ona jej večer pošle úlohu.",
       "Je zdravá, len sa jej dnes nechce ísť do školy."
     ]
+  },
+  {
+    "id": "g002",
+    "es": "Mi hermano Diego tiene veinte años y vive con nosotros. Siempre come en la cocina y nunca lava los platos. Mi mamá está un poco cansada de eso.",
+    "sk": "Môj brat Diego má dvadsať rokov a býva s nami. Vždy je v kuchyni a nikdy neumýva riad. Mamu to už trochu unavuje.",
+    "level": "A1",
+    "topics": ["family", "home"],
+    "answer": "Brat býva doma, neumýva riad a mama z toho nie je nadšená.",
+    "distractors": [
+      "Brat býva sám a mama mu chodí umývať riad.",
+      "Brat vždy umýva riad a mama je z neho nadšená.",
+      "Mama je unavená, lebo brat veľa pracuje v reštaurácii."
+    ]
+  },
+  {
+    "id": "g003",
+    "es": "Hoy está lloviendo mucho en Guadalajara. Lucía quiere ir al parque con su perro, pero va a ver una película en casa.",
+    "sk": "Dnes v Guadalajare veľmi prší. Lucía chce ísť so psom do parku, ale pozrie si doma film.",
+    "level": "A1",
+    "topics": ["weather", "hobbies"],
+    "answer": "Prší, tak Lucía namiesto parku zostane doma pri filme.",
+    "distractors": [
+      "Je pekne, tak Lucía ide so psom do parku.",
+      "Prší, ale Lucía aj tak ide so psom do parku.",
+      "Prší, tak Lucía ide so psom do kina na film."
+    ]
+  },
+  {
+    "id": "g004",
+    "es": "En la esquina de mi casa hay un puesto de tacos. Los tacos de pastor cuestan quince pesos y son muy buenos. Siempre hay mucha gente en la noche.",
+    "sk": "Na rohu pri mojom dome je stánok s tacos. Tacos al pastor stoja pätnásť pesos a sú veľmi dobré. Večer je tam vždy veľa ľudí.",
+    "level": "A1",
+    "topics": ["food", "city"],
+    "answer": "Pri dome je obľúbený a lacný stánok s dobrými tacos.",
+    "distractors": [
+      "Pri dome je drahá reštaurácia, kde večer nikto nie je.",
+      "Pri dome je stánok s tacos, ale večer je vždy zatvorený.",
+      "Stánok s tacos je ďaleko a tacos tam nie sú dobré."
+    ]
+  },
+  {
+    "id": "g005",
+    "es": "Mi papá trabaja en un hospital. Empieza a las seis de la mañana y regresa a casa a las tres de la tarde. Por eso come con nosotros todos los días.",
+    "sk": "Môj otec pracuje v nemocnici. Začína o šiestej ráno a domov sa vracia o tretej popoludní. Preto s nami každý deň obeduje.",
+    "level": "A1",
+    "topics": ["family", "work", "time"],
+    "answer": "Otec začína v nemocnici skoro, a preto môže obedovať s rodinou.",
+    "distractors": [
+      "Otec pracuje v nemocnici do noci, a preto s rodinou neobeduje.",
+      "Otec začína v škole skoro, a preto obeduje v práci.",
+      "Otec pracuje v nemocnici len cez víkend, inak je doma."
+    ]
+  },
+  {
+    "id": "g006",
+    "es": "Necesito zapatos nuevos para la boda de mi prima. Los negros son muy bonitos, pero cuestan mucho. Voy a comprar unos cafés, que son más baratos.",
+    "sk": "Potrebujem nové topánky na sesternicinu svadbu. Čierne sú veľmi pekné, ale stoja veľa. Kúpim si hnedé, ktoré sú lacnejšie.",
+    "level": "A1",
+    "topics": ["clothes", "shopping"],
+    "answer": "Na svadbu si kúpi lacnejšie hnedé topánky namiesto drahých čiernych.",
+    "distractors": [
+      "Na svadbu si kúpi drahé čierne topánky, lebo sú krajšie.",
+      "Na svadbu si kúpi hnedé topánky, lebo čierne už nemajú.",
+      "Sesternica si na svadbu kupuje nové hnedé topánky."
+    ]
+  },
+  {
+    "id": "g007",
+    "es": "¡Hola! Me llamo Kevin y soy de Canadá. Estoy en Oaxaca por dos semanas y estoy aprendiendo español en una escuela del centro.",
+    "sk": "Ahoj! Volám sa Kevin a som z Kanady. Som dva týždne v Oaxace a učím sa španielčinu v jednej škole v centre.",
+    "level": "A1",
+    "topics": ["greetings", "travel"],
+    "answer": "Kevin z Kanady je na dva týždne v Oaxace a učí sa španielčinu.",
+    "distractors": [
+      "Kevin z Oaxacy dva týždne študuje angličtinu v Kanade.",
+      "Kevin z Kanady učí dva týždne angličtinu v škole v Oaxace.",
+      "Kevin z Kanady žije v Oaxace už dva roky a pracuje tam."
+    ]
+  },
+  {
+    "id": "g008",
+    "es": "Me duele mucho la espalda porque trabajo todo el día en la computadora. El doctor dice que necesito caminar más y descansar un poco.",
+    "sk": "Veľmi ma bolí chrbát, lebo celý deň pracujem pri počítači. Lekár hovorí, že potrebujem viac chodiť a trochu oddychovať.",
+    "level": "A1",
+    "topics": ["body", "health"],
+    "answer": "Od práce pri počítači ho bolí chrbát a lekár mu radí viac chodiť.",
+    "distractors": [
+      "Od behania ho bolí chrbát a lekár mu radí menej chodiť.",
+      "Bolí ho hlava od počítača a lekár mu radí spať.",
+      "Od práce pri počítači ho bolí chrbát, ale lekár hovorí, že nič nemá."
+    ]
+  },
+  {
+    "id": "g009",
+    "es": "Los domingos mi abuelo y yo vamos al bosque en bicicleta. Él tiene setenta años, pero siempre llega primero. ¡Yo nunca puedo ganarle!",
+    "sk": "V nedeľu chodíme s dedkom na bicykloch do lesa. Má sedemdesiat rokov, ale vždy príde prvý. Ja ho nikdy neviem predbehnúť!",
+    "level": "A1",
+    "topics": ["family", "nature", "hobbies"],
+    "answer": "S dedkom chodí bicyklovať do lesa a dedko je vždy rýchlejší.",
+    "distractors": [
+      "S dedkom chodí bicyklovať do lesa a dedko vždy zaostáva.",
+      "S dedkom chodí v nedeľu pešo do lesa, lebo dedko nemá bicykel.",
+      "Dedko chodí do lesa na bicykli sám, lebo vnuk nemá čas."
+    ]
+  },
+  {
+    "id": "g010",
+    "es": "Mi celular nuevo cuesta cuatro mil pesos. Tiene una cámara muy buena, pero la batería dura poco. Tengo que cargarlo dos veces al día.",
+    "sk": "Môj nový mobil stojí štyritisíc pesos. Má veľmi dobrý fotoaparát, ale batéria dlho nevydrží. Musím ho nabíjať dvakrát denne.",
+    "level": "A1",
+    "topics": ["tech", "numbers"],
+    "answer": "Nový mobil dobre fotí, ale batériu treba nabíjať dvakrát denne.",
+    "distractors": [
+      "Nový mobil zle fotí, ale batéria vydrží niekoľko dní.",
+      "Nový mobil dobre fotí a batériu stačí nabiť raz za týždeň.",
+      "Chce si kúpiť mobil za štyritisíc pesos, lebo starý zle fotí."
+    ]
   }
 ]

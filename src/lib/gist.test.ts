@@ -45,7 +45,7 @@ describe('gist lessons', () => {
       expect([...task.order].sort()).toEqual([0, 1, 2, 3])
       expect(task.gist.level).toBe('A1')
     }
-    expect(getNumberedLessonCount(filter)).toBe(1)
+    expect(getNumberedLessonCount(filter)).toBe(Math.ceil(gists.filter((g) => g.level === 'A1').length / 5))
     expect(createNumberedLesson(filter, 1, seededRandom(2)).every((t) => t.kind === 'gist')).toBe(true)
   })
 

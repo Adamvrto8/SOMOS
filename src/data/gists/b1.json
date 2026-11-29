@@ -11,5 +11,122 @@
       "V nedeľu nepracoval kvôli babke a šéf sa na neho veľmi nahneval.",
       "V nedeľu zastúpil kolegu Luisa, ktorý mal oslavu narodenín babky."
     ]
+  },
+  {
+    "id": "g202",
+    "es": "Cuando llegamos al aeropuerto, el vuelo ya había salido. Habíamos calculado mal la hora porque mi esposo pensaba que salía a las cuatro y no a las dos. La aerolínea nos cambió el boleto por uno del día siguiente, pero tuvimos que pagar una noche de hotel. La próxima vez revisaré yo los boletos.",
+    "sk": "Keď sme prišli na letisko, lietadlo už odletelo. Zle sme si vyrátali čas, lebo manžel si myslel, že letí o štvrtej, a nie o druhej. Letecká spoločnosť nám vymenila letenku za ďalší deň, ale museli sme zaplatiť noc v hoteli. Nabudúce si letenky skontrolujem ja.",
+    "level": "B1",
+    "topics": ["travel", "time"],
+    "answer": "Zmeškali let pre zlý čas, leteli na druhý deň a platili hotel.",
+    "distractors": [
+      "Zmeškali let pre zápchu, ale aerolínka im zaplatila aj hotel.",
+      "Prišli na letisko skôr, lebo manžel si pomýlil čas odletu.",
+      "Zmeškali let a letenku im nevymenili, tak išli autobusom."
+    ]
+  },
+  {
+    "id": "g203",
+    "es": "Mi hermana menor me escribió que quiere estudiar en Alemania. Mis papás no están muy contentos; dicen que es peligroso que viva tan lejos sola. Yo creo que es una buena idea y le prometí que la ayudaré a convencerlos. Si consigue la beca, se irá en septiembre.",
+    "sk": "Mladšia sestra mi napísala, že chce študovať v Nemecku. Rodičia nie sú veľmi radi; hovoria, že je nebezpečné, aby žila tak ďaleko sama. Ja si myslím, že je to dobrý nápad, a sľúbila som jej, že jej ich pomôžem presvedčiť. Ak dostane štipendium, v septembri odíde.",
+    "level": "B1",
+    "topics": ["family", "emotions", "school"],
+    "answer": "Sestra chce študovať v Nemecku; rodičia sa boja, ale pisateľka ju podporí.",
+    "distractors": [
+      "Sestra chce študovať v Nemecku a rodičia sú z toho nadšení.",
+      "Sestra už v Nemecku študuje a chce sa vrátiť domov.",
+      "Rodičia chcú poslať sestru do Nemecka, ale ona nechce ísť."
+    ]
+  },
+  {
+    "id": "g204",
+    "es": "El médico me dijo que tengo el colesterol alto. Me recomendó que deje de comer tanta carne roja y que haga ejercicio por lo menos tres veces a la semana. Al principio me pareció imposible, pero ya llevo un mes caminando todas las mañanas. En dos meses tendré que hacerme otro análisis.",
+    "sk": "Lekár mi povedal, že mám vysoký cholesterol. Odporučil mi, aby som prestal jesť toľko červeného mäsa a cvičil aspoň trikrát do týždňa. Spočiatku sa mi to zdalo nemožné, ale už mesiac každé ráno chodím na prechádzky. O dva mesiace si budem musieť dať urobiť ďalší rozbor.",
+    "level": "B1",
+    "topics": ["health", "food"],
+    "answer": "Lekár mu pre cholesterol odporučil zmeny a on už mesiac ráno chodí.",
+    "distractors": [
+      "Pre vysoký cholesterol mu lekár zakázal akýkoľvek pohyb a dal lieky.",
+      "Lekár povedal, že má cholesterol v poriadku a môže jesť mäso.",
+      "Pre vysoký cholesterol si už dal urobiť druhý rozbor a je zdravý."
+    ]
+  },
+  {
+    "id": "g205",
+    "es": "Estamos buscando departamento en la Ciudad de México y es muy difícil. Los que nos gustan cuestan demasiado, y los baratos están lejísimos del trabajo. Ayer vimos uno en la colonia Narvarte que no estaba mal, aunque no tiene elevador y está en el quinto piso. Si el dueño baja un poco la renta, lo rentaremos.",
+    "sk": "Hľadáme byt v Mexico City a je to veľmi ťažké. Tie, ktoré sa nám páčia, sú pridrahé, a lacné sú strašne ďaleko od práce. Včera sme videli jeden v štvrti Narvarte, ktorý nebol zlý, aj keď nemá výťah a je na piatom poschodí. Ak majiteľ trochu zníži nájom, prenajmeme si ho.",
+    "level": "B1",
+    "topics": ["home", "city"],
+    "answer": "Našli slušný byt bez výťahu a vezmú ho, ak bude nájom nižší.",
+    "distractors": [
+      "Našli lacný byt blízko práce a hneď podpísali zmluvu.",
+      "Našli byt s výťahom, ale majiteľ nájom znížiť nechce.",
+      "Hľadajú dom na predaj, lebo prenájom je v meste pridrahý."
+    ]
+  },
+  {
+    "id": "g206",
+    "es": "Hace un mes borré todas las redes sociales de mi celular. Los primeros días tomaba el celular cada cinco minutos sin saber para qué. Ahora duermo mejor y leo más, aunque a veces me entero tarde de las noticias de mis amigos. No sé si regresaré, pero por ahora estoy tranquila.",
+    "sk": "Pred mesiacom som si z mobilu vymazala všetky sociálne siete. Prvé dni som každých päť minút brala mobil do ruky a nevedela som prečo. Teraz lepšie spím a viac čítam, aj keď sa niekedy o novinkách kamarátov dozviem neskoro. Neviem, či sa vrátim, ale zatiaľ som pokojná.",
+    "level": "B1",
+    "topics": ["tech", "emotions"],
+    "answer": "Bez sociálnych sietí lepšie spí a viac číta, hoci niečo zmešká.",
+    "distractors": [
+      "Bez sociálnych sietí nevydržala ani týždeň a už sa vrátila.",
+      "Bez sociálnych sietí horšie spí, lebo jej chýbajú kamaráti.",
+      "Kamaráti ju prehovorili, aby si vymazala sociálne siete."
+    ]
+  },
+  {
+    "id": "g207",
+    "es": "Este año casi no llovió en el norte del país y muchos ranchos se quedaron sin agua. Mi tío, que tiene vacas en Chihuahua, tuvo que vender la mitad porque no podía darles de comer. Dice que si el próximo año pasa lo mismo, tendrá que cerrar el rancho y buscar trabajo en la ciudad. Los expertos dicen que las sequías serán cada vez más frecuentes.",
+    "sk": "Tento rok na severe krajiny skoro nepršalo a veľa rančov zostalo bez vody. Strýko, ktorý má kravy v Chihuahue, musel predať polovicu, lebo ich nemal čím kŕmiť. Hovorí, že ak sa budúci rok stane to isté, bude musieť ranč zavrieť a hľadať prácu v meste. Odborníci hovoria, že suchá budú čoraz častejšie.",
+    "level": "B1",
+    "topics": ["nature", "weather", "family"],
+    "answer": "Pre sucho strýko predal polovicu kráv a možno bude musieť ranč zavrieť.",
+    "distractors": [
+      "Pre povodne strýko predal polovicu kráv a ranč už zavrel.",
+      "Pre sucho strýko kúpil ďalšie kravy, lebo boli lacné.",
+      "Strýko zavrel ranč v meste a presťahoval sa do Chihuahuy."
+    ]
+  },
+  {
+    "id": "g208",
+    "es": "Compré una chamarra por internet porque estaba en oferta. Cuando llegó, me di cuenta de que era dos tallas más chica de lo que había pedido. Escribí a la tienda y me contestaron que me devolverán el dinero en cuanto reciban la chamarra. Lo malo es que yo tengo que pagar el envío.",
+    "sk": "Kúpil som si cez internet bundu, lebo bola v akcii. Keď prišla, zistil som, že je o dve veľkosti menšia, než som si objednal. Napísal som obchodu a odpovedali mi, že mi vrátia peniaze, len čo bundu dostanú. Zlé je, že poštovné musím zaplatiť ja.",
+    "level": "B1",
+    "topics": ["shopping", "clothes", "tech"],
+    "answer": "Prišla mu malá bunda; peniaze mu vrátia, ale poštovné platí sám.",
+    "distractors": [
+      "Prišla mu malá bunda a obchod mu peniaze odmietol vrátiť.",
+      "Prišla mu správna bunda, ale v inej farbe, tak ju vymenia.",
+      "Prišla mu malá bunda; obchod mu pošle väčšiu a zaplatí poštovné."
+    ]
+  },
+  {
+    "id": "g209",
+    "es": "Desde enero estudio inglés en línea con un maestro de Irlanda. Las clases son a las siete de la mañana, porque para él ya es mediodía. Al principio me costaba despertarme, pero ahora es mi momento favorito del día. Mi meta es que en diciembre pueda hacer una entrevista de trabajo en inglés.",
+    "sk": "Od januára sa učím angličtinu online s učiteľom z Írska. Hodiny sú o siedmej ráno, lebo uňho je už poludnie. Spočiatku som ťažko vstával, ale teraz je to moja obľúbená časť dňa. Mojím cieľom je, aby som v decembri zvládol pracovný pohovor po anglicky.",
+    "level": "B1",
+    "topics": ["school", "work", "time"],
+    "answer": "Ranné hodiny angličtiny s Írom si obľúbil a chce zvládnuť pohovor.",
+    "distractors": [
+      "Ranné hodiny angličtiny s Írom ho nebavia a chce s nimi skončiť.",
+      "Večerné hodiny angličtiny má v Írsku, kam sa presťahoval za prácou.",
+      "Učí angličtinu írskeho študenta, ktorý chce v decembri pohovor."
+    ]
+  },
+  {
+    "id": "g210",
+    "es": "Anoche los vecinos de arriba hicieron una fiesta hasta las tres de la mañana. No pude dormir, así que hoy les dejé una nota muy amable en la puerta. Hace una hora tocaron el timbre: me pidieron perdón y me regalaron un pastel. Creo que la próxima vez me invitarán a la fiesta.",
+    "sk": "Včera v noci mali susedia nado mnou párty do tretej rána. Nemohol som spať, tak som im dnes nechal na dverách veľmi milý odkaz. Pred hodinou zazvonili: ospravedlnili sa a darovali mi koláč. Myslím, že nabudúce ma na párty pozvú.",
+    "level": "B1",
+    "topics": ["city", "home", "emotions"],
+    "answer": "Susedia v noci rušili, no po milom odkaze sa ospravedlnili a priniesli koláč.",
+    "distractors": [
+      "Susedia v noci rušili a po odkaze sa urazili a nezdravia ho.",
+      "Susedia ho pozvali na párty, ale on nemohol prísť, lebo spal.",
+      "Susedia mu nechali odkaz, lebo on mal v noci hlučnú párty."
+    ]
   }
 ]

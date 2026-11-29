@@ -1,0 +1,132 @@
+[
+  {
+    "id": "g301",
+    "es": "Cuando mi empresa anunció que podríamos trabajar desde casa para siempre, me pareció un sueño. Durante los primeros meses ahorré tiempo y dinero, y por fin pude desayunar con calma. Sin embargo, poco a poco empecé a sentirme aislada: hablaba con mis compañeros solo por videollamada y casi no salía del departamento. Ahora voy a la oficina dos días a la semana, aunque nadie me obliga. Si me hubieran dicho hace un año que extrañaría el tráfico, no lo habría creído.",
+    "sk": "Keď firma oznámila, že môžeme navždy pracovať z domu, zdalo sa mi to ako sen. Prvé mesiace som ušetrila čas aj peniaze a konečne som mohla v pokoji raňajkovať. Postupne som sa však začala cítiť izolovaná: s kolegami som sa rozprávala len cez videohovory a z bytu som skoro nevychádzala. Teraz chodím do kancelárie dva dni v týždni, hoci ma nikto nenúti. Keby mi pred rokom niekto povedal, že mi bude chýbať doprava, neverila by som mu.",
+    "level": "B2",
+    "topics": ["work", "tech", "emotions"],
+    "answer": "Práca z domu ju najprv tešila, ale cítila sa sama, tak dobrovoľne chodí do kancelárie.",
+    "distractors": [
+      "Práca z domu ju najprv tešila, ale firma ju prinútila vrátiť sa do kancelárie.",
+      "Práca z domu ju od začiatku trápila, ale teraz si ju konečne užíva.",
+      "Práca z domu jej šetrí čas, a preto už do kancelárie nechodí vôbec."
+    ]
+  },
+  {
+    "id": "g302",
+    "es": "El verano pasado hicimos un recorrido en kayak por la laguna de Bacalar, famosa por sus siete tonos de azul. El guía nos explicó que los estromatolitos de la orilla están entre los seres vivos más antiguos del planeta, y que basta con pisarlos para dañarlos. Me sorprendió que, a pesar de los letreros, varios turistas se subieran a ellos para tomarse fotos. Cuando se lo comentamos al guía, se encogió de hombros y dijo que nadie vigila. Me fui de ahí con una mezcla de asombro y tristeza.",
+    "sk": "Minulé leto sme sa plavili na kajaku po lagúne Bacalar, ktorá je známa siedmimi odtieňmi modrej. Sprievodca nám vysvetlil, že stromatolity pri brehu patria medzi najstaršie živé organizmy na planéte a že stačí na ne stúpiť a poškodia sa. Prekvapilo ma, že napriek tabuliam si na ne viacerí turisti vyliezli, aby sa odfotili. Keď sme to spomenuli sprievodcovi, pokrčil plecami a povedal, že to nikto nestráži. Odišla som odtiaľ s pocitom úžasu aj smútku.",
+    "level": "B2",
+    "topics": ["nature", "travel"],
+    "answer": "Krásna lagúna ju očarila, ale mrzelo ju, ako turisti ničia stromatolity.",
+    "distractors": [
+      "Krásna lagúna ju očarila a sprievodca prísne strážil, aby nikto nič nepoškodil.",
+      "Sprievodca jej dovolil odfotiť sa na stromatolitoch, lebo sa nedajú poškodiť.",
+      "Lagúna ju sklamala, lebo voda vôbec nebola taká modrá ako na fotkách."
+    ]
+  },
+  {
+    "id": "g303",
+    "es": "Mi abuelo nunca hablaba de su infancia en el campo. Siempre que le preguntábamos, cambiaba de tema o decía que eran tiempos que no valía la pena recordar. El año pasado, poco antes de morir, me pidió que lo llevara a su pueblo en Zacatecas. Recorrimos las calles en silencio hasta que se detuvo frente a una casa en ruinas y me contó, por primera vez, que ahí había trabajado desde los ocho años. Entendí entonces por qué había preferido callar.",
+    "sk": "Starý otec nikdy nerozprával o svojom detstve na vidieku. Vždy, keď sme sa pýtali, zmenil tému alebo povedal, že na tie časy sa neoplatí spomínať. Minulý rok, krátko pred smrťou, ma požiadal, aby som ho vzal do jeho dediny v Zacatecas. Mlčky sme prechádzali ulicami, až sa zastavil pred rozpadnutým domom a po prvý raz mi povedal, že tam pracoval od ôsmich rokov. Vtedy som pochopil, prečo radšej mlčal.",
+    "level": "B2",
+    "topics": ["family", "emotions"],
+    "answer": "Dedko o ťažkom detstve mlčal, kým vnukovi pred smrťou neukázal, kde pracoval ako dieťa.",
+    "distractors": [
+      "Dedko rád rozprával o šťastnom detstve a raz vnuka vzal do svojej dediny.",
+      "Vnuk zistil, že dedko v detstve pracoval, z listov, ktoré našiel po jeho smrti.",
+      "Dedko chcel ísť do dediny kúpiť starý dom, v ktorom sa narodil."
+    ]
+  },
+  {
+    "id": "g304",
+    "es": "Hace diez años, nadie en mi colonia sabía qué era el ramen. Hoy hay cuatro restaurantes japoneses en la misma calle, y para conseguir mesa los viernes hay que hacer fila. Doña Rosa, que vende tamales en la esquina desde hace treinta años, me confesó que al principio temía perder clientes. Lo curioso es que ocurrió lo contrario: los que salen de los restaurantes con hambre todavía le compran un tamal para el camino. «Ojalá abrieran más», me dijo riéndose.",
+    "sk": "Pred desiatimi rokmi nikto v mojej štvrti nevedel, čo je ramen. Dnes sú na tej istej ulici štyri japonské reštaurácie a v piatok treba na stôl čakať v rade. Pani Rosa, ktorá na rohu predáva tamales už tridsať rokov, sa mi priznala, že sa spočiatku bála, že príde o zákazníkov. Zaujímavé je, že sa stal opak: tí, čo vyjdú z reštaurácií hladní, si u nej ešte kúpia tamal na cestu. „Kiežby ich otvorili viac,“ povedala mi so smiechom.",
+    "level": "B2",
+    "topics": ["food", "city"],
+    "answer": "Japonské reštaurácie pani Rose nevzali zákazníkov, naopak jej ich priniesli.",
+    "distractors": [
+      "Japonské reštaurácie pani Rose vzali zákazníkov, a tak predaj tamales ukončila.",
+      "Pani Rosa si otvorila japonskú reštauráciu, lebo tamales sa už nepredávali.",
+      "Japonské reštaurácie sú v štvrti prázdne, lebo ľudia chcú radšej tamales."
+    ]
+  },
+  {
+    "id": "g305",
+    "es": "Durante años pensé que dormir seis horas era suficiente. Trabajaba hasta tarde, tomaba tres cafés al día y me sentía orgullosa de lo poco que descansaba. Todo cambió cuando empecé a olvidar cosas sencillas, como dónde había dejado las llaves o el nombre de un compañero. La neuróloga me explicó que no tenía ninguna enfermedad: simplemente mi cerebro no estaba descansando. Me recomendó que durmiera al menos ocho horas y que dejara el café después de mediodía. Un mes después, la diferencia es enorme.",
+    "sk": "Roky som si myslela, že spať šesť hodín stačí. Pracovala som dlho do noci, pila som tri kávy denne a bola som hrdá na to, ako málo oddychujem. Všetko sa zmenilo, keď som začala zabúdať jednoduché veci, napríklad kam som položila kľúče alebo meno kolegu. Neurologička mi vysvetlila, že nemám žiadnu chorobu: môj mozog si jednoducho neoddychoval. Odporučila mi, aby som spala aspoň osem hodín a po obede už nepila kávu. O mesiac neskôr je rozdiel obrovský.",
+    "level": "B2",
+    "topics": ["health", "body", "time"],
+    "answer": "Zábudlivosť spôsoboval nedostatok spánku; keď spí viac, cíti sa oveľa lepšie.",
+    "distractors": [
+      "Zábudlivosť spôsobovala choroba, ktorú jej lekárka zistila a lieči liekmi.",
+      "Zábudlivosť spôsoboval nedostatok spánku, ale ani osem hodín jej nepomohlo.",
+      "Lekárka jej odporučila piť viac kávy, aby sa cez deň lepšie sústredila."
+    ]
+  },
+  {
+    "id": "g306",
+    "es": "Mi hijo de quince años quiere dejar la prepa para dedicarse a hacer videos en internet. Dice que uno de sus amigos ya gana más que sus papás y que la escuela no le enseña nada útil. Mi primera reacción fue prohibírselo, pero mi esposa me convenció de que lo escucháramos. Al final llegamos a un acuerdo: seguirá estudiando, y si sus calificaciones no bajan, le compraremos una cámara mejor. Veremos cuánto le dura el entusiasmo.",
+    "sk": "Môj pätnásťročný syn chce odísť zo strednej a venovať sa natáčaniu videí na internet. Hovorí, že jeden jeho kamarát už zarába viac ako jeho rodičia a že v škole sa nič užitočné nenaučí. Moja prvá reakcia bola zakázať mu to, ale manželka ma presvedčila, aby sme ho vypočuli. Nakoniec sme sa dohodli: bude ďalej študovať, a ak sa mu nezhoršia známky, kúpime mu lepšiu kameru. Uvidíme, ako dlho mu nadšenie vydrží.",
+    "level": "B2",
+    "topics": ["school", "family", "tech"],
+    "answer": "Syn chcel nechať školu kvôli videám; dohodli sa, že bude študovať a dostane kameru.",
+    "distractors": [
+      "Syn chcel nechať školu kvôli videám a rodičia mu to nakoniec dovolili.",
+      "Syn chcel nechať školu kvôli videám, ale otec mu všetko prísne zakázal.",
+      "Syn má zlé známky, a preto mu rodičia vzali kameru."
+    ]
+  },
+  {
+    "id": "g307",
+    "es": "Desde que me jubilé, aprendí a tocar la guitarra, algo que siempre había querido hacer. Mi nieta me enseña los acordes por videollamada cada sábado, y entre semana practico una hora diaria. Al principio me dolían tanto los dedos que pensé en rendirme. Ahora ya puedo tocar unas cinco canciones de José Alfredo Jiménez, aunque mi esposa dice que las canto peor de lo que las toco. El mes que viene tocaré por primera vez en la fiesta de la familia.",
+    "sk": "Odkedy som na dôchodku, naučil som sa hrať na gitare, čo som vždy chcel. Vnučka ma každú sobotu cez videohovor učí akordy a cez týždeň cvičím hodinu denne. Spočiatku ma prsty boleli tak, že som to chcel vzdať. Teraz už viem zahrať asi päť piesní od José Alfreda Jiméneza, hoci manželka hovorí, že ich spievam horšie, ako ich hrám. Budúci mesiac budem prvý raz hrať na rodinnej oslave.",
+    "level": "B2",
+    "topics": ["hobbies", "family"],
+    "answer": "Dôchodca sa s pomocou vnučky naučil hrať na gitare a čoskoro bude hrať rodine.",
+    "distractors": [
+      "Dôchodca sa chcel naučiť hrať na gitare, ale pre bolesť prstov to vzdal.",
+      "Vnučka sa od dedka učí hrať na gitare a bude hrať na oslave.",
+      "Dôchodca učí vnučku spievať piesne José Alfreda Jiméneza cez videohovor."
+    ]
+  },
+  {
+    "id": "g308",
+    "es": "Cuando llegué a Monterrey para estudiar, pensaba que hablaba bien español. El primer día, un compañero me preguntó si quería ir por unas carnes asadas «al ratito», y yo me quedé esperando cinco minutos. Después supe que «al ratito» podía significar cualquier momento de la tarde. También me costó entender que «ahorita» casi nunca quiere decir «ahora mismo». Hoy me río de esas confusiones, pero en aquel momento me sentía perdida.",
+    "sk": "Keď som prišla do Monterrey študovať, myslela som si, že hovorím dobre po španielsky. Prvý deň sa ma spolužiak spýtal, či chcem ísť „al ratito“ na grilované mäso, a ja som päť minút čakala. Potom som zistila, že „al ratito“ môže znamenať hocikedy počas popoludnia. Ťažko som chápala aj to, že „ahorita“ takmer nikdy neznamená „hneď teraz“. Dnes sa na tých nedorozumeniach smejem, ale vtedy som sa cítila stratená.",
+    "level": "B2",
+    "topics": ["travel", "greetings", "time"],
+    "answer": "Mexické výrazy pre čas ju spočiatku mýlili, dnes sa na tom smeje.",
+    "distractors": [
+      "Mexické výrazy pre čas ju mýlili, a preto zo školy v Monterrey odišla.",
+      "Spolužiak ju pozval na grilovačku, ale ona prišla o hodinu neskôr.",
+      "Hneď od prvého dňa rozumela všetkým mexickým výrazom pre čas."
+    ]
+  },
+  {
+    "id": "g309",
+    "es": "El sismo nos despertó a las cuatro de la mañana. Al principio pensé que era un camión de carga pasando por la calle, hasta que empezaron a caerse los libros del librero. Bajamos los cinco pisos en pijama, con el perro en brazos, y nos quedamos en el parque con los vecinos hasta que amaneció. Por suerte nadie salió herido, aunque el edificio tiene grietas y un ingeniero tendrá que revisarlo. Desde entonces dejo unos zapatos y una linterna junto a la cama.",
+    "sk": "Zemetrasenie nás zobudilo o štvrtej ráno. Najprv som si myslel, že ulicou ide nákladiak, až kým nezačali padať knihy z knižnice. Zbehli sme päť poschodí v pyžame, so psom na rukách, a zostali sme v parku so susedmi, kým sa nerozvidnelo. Našťastie sa nikto nezranil, hoci budova má praskliny a bude ju musieť skontrolovať inžinier. Odvtedy mám pri posteli topánky a baterku.",
+    "level": "B2",
+    "topics": ["home", "nature"],
+    "answer": "Po nočnom zemetrasení utiekli do parku; nikto sa nezranil, ale budova má praskliny.",
+    "distractors": [
+      "Po nočnom zemetrasení zostali v byte, lebo budova nemala žiadne škody.",
+      "Po nočnom zemetrasení sa jeden zo susedov vážne zranil v parku.",
+      "Nákladiak v noci narazil do budovy a popadali knihy z knižnice."
+    ]
+  },
+  {
+    "id": "g310",
+    "es": "Hace dos años decidí anotar en una aplicación cada peso que gastaba. Al final del primer mes descubrí que se me iban casi dos mil pesos en cafés y comida a domicilio, más de lo que pagaba de luz y gas juntos. No me prohibí nada, pero empecé a preparar café en casa y a pedir comida solo los viernes. Con lo que ahorré ese año, pagué un viaje a Oaxaca con mi hermana. Lo más difícil no fue gastar menos, sino ver los números con honestidad.",
+    "sk": "Pred dvoma rokmi som sa rozhodla zapisovať do aplikácie každé peso, ktoré minem. Na konci prvého mesiaca som zistila, že mi skoro dvetisíc pesos odchádza na kávu a jedlo s donáškou, viac, než platím za elektrinu a plyn dokopy. Nič som si nezakázala, ale začala som si robiť kávu doma a jedlo objednávať len v piatok. Z toho, čo som v ten rok ušetrila, som zaplatila výlet do Oaxacy so sestrou. Najťažšie nebolo míňať menej, ale úprimne sa pozrieť na čísla.",
+    "level": "B2",
+    "topics": ["shopping", "numbers", "tech"],
+    "answer": "Zapisovanie výdavkov jej ukázalo, kde míňa, a z úspor zaplatila výlet.",
+    "distractors": [
+      "Zapisovanie výdavkov jej ukázalo, že najviac míňa za elektrinu a plyn.",
+      "Zapisovanie výdavkov ju tak vystrašilo, že si zakázala všetku kávu a jedlo.",
+      "Sestra jej zaplatila výlet do Oaxacy, lebo sama nič neušetrila."
+    ]
+  }
+]
