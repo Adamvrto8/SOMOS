@@ -292,7 +292,12 @@ test('"Prečo? Opýtaj sa SOMO" in a lesson explains the task over it, and Back 
   // Chyby offer the same for every task kept there (the wrong answer is kept on going on).
   await page.getByRole('button', { name: 'Pokračovať' }).tap()
   await expect(page.getByRole('button', { name: 'Prečo? Opýtaj sa SOMO' })).toHaveCount(0)
-  await page.goto('/archive?tab=mistakes')
+  // In-app navigation, not a reload: the mistake is written after Pokračovať without being awaited, and a reload
+  // on a slow runner (CI) could cut that write off. Chyby then show it as soon as it lands.
+  await page.evaluate(() => {
+    history.pushState({}, '', '/archive?tab=mistakes')
+    dispatchEvent(new PopStateEvent('popstate'))
+  })
   await page.getByRole('button', { name: /^Opýtať sa SOMO na úlohu:/ }).first().tap()
   await expect.poll(() => chat.questions.length).toBe(2)
   expect(chat.questions[1]).toMatch(/^Vysvetli mi túto úlohu/)
