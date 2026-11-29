@@ -15,6 +15,7 @@ describe('skill groups', () => {
     expect(typesOfSkill('grammar').sort()).toEqual(['choice', 'conjugation', 'findmistake', 'truefalse'])
     expect(typesOfSkill('writing').sort()).toEqual(['builder', 'translation'])
     expect(typesOfSkill('listening').sort()).toEqual(['dictation', 'speaking'])
+    expect(typesOfSkill('reading')).toEqual(['gist'])
   })
 
   it('tells a skill from anything else', () => {

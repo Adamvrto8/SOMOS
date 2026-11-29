@@ -4,8 +4,8 @@ import type { ExerciseType } from './lesson'
 // The skill groups of Cvičiť: what an exercise trains. A filter over the exercises, not a lock or a course.
 // docs/skill-groups-spec.md
 
-export type Skill = 'vocabulary' | 'grammar' | 'writing' | 'listening'
-export const SKILLS: readonly Skill[] = ['vocabulary', 'grammar', 'writing', 'listening']
+export type Skill = 'vocabulary' | 'grammar' | 'writing' | 'listening' | 'reading'
+export const SKILLS: readonly Skill[] = ['vocabulary', 'grammar', 'writing', 'listening', 'reading']
 
 /** The group of every exercise type. A Record, so a new ExerciseType does not compile until it has one. */
 export const SKILL_OF: Record<ExerciseType, Skill> = {
@@ -20,6 +20,7 @@ export const SKILL_OF: Record<ExerciseType, Skill> = {
   translation: 'writing',
   dictation: 'listening',
   speaking: 'listening',
+  gist: 'reading',
 }
 
 export const typesOfSkill = (skill: Skill): ExerciseType[] =>
