@@ -2,7 +2,7 @@
   {
     "id": "g301",
     "en": "When my company announced that we could work from home forever, it seemed like a dream. In the first months I saved time and money, and I could finally have breakfast in peace. Little by little, though, I started to feel isolated: I only talked to my coworkers on video calls and hardly left the apartment. Now I go to the office two days a week, even though nobody makes me. If someone had told me a year ago that I'd miss the traffic, I wouldn't have believed it.",
-    "answer": "Working from home pleased her at first, but she felt alone, so she chooses to go to the office.",
+    "answer": "Feeling lonely at home, she chose to go back to the office.",
     "distractors": [
       "Working from home pleased her at first, but her company forced her back to the office.",
       "Working from home bothered her from the start, but now she finally enjoys it.",
@@ -24,7 +24,7 @@
     "en": "My grandfather never talked about his childhood in the countryside. Whenever we asked, he changed the subject or said those were times not worth remembering. Last year, shortly before he died, he asked me to take him to his village in Zacatecas. We walked the streets in silence until he stopped in front of a ruined house and told me, for the first time, that he had worked there since he was eight. I understood then why he had preferred to keep quiet.",
     "answer": "Grandpa kept quiet about his hard childhood until he showed his grandson where he'd worked as a boy.",
     "distractors": [
-      "Grandpa loved talking about his happy childhood and once took his grandson to his village.",
+      "Grandpa loved talking about his happy childhood in the countryside and once took his grandson to his village.",
       "The grandson learned grandpa had worked as a child from letters found after his death.",
       "Grandpa wanted to go to his village to buy the old house he was born in."
     ]
@@ -45,7 +45,7 @@
     "answer": "Her forgetfulness came from too little sleep; sleeping more, she feels much better.",
     "distractors": [
       "Her forgetfulness came from an illness the doctor found and treats with pills.",
-      "Her forgetfulness came from too little sleep, but even eight hours didn't help.",
+      "Her forgetfulness came from too little sleep, but even eight hours a night didn't help her at all.",
       "The doctor advised her to drink more coffee to focus better during the day."
     ]
   },
@@ -55,7 +55,7 @@
     "answer": "Their son wanted to quit school for videos; they agreed he'll study and get a camera.",
     "distractors": [
       "Their son wanted to quit school for videos and the parents finally let him.",
-      "Their son wanted to quit school for videos, but his father strictly forbade everything.",
+      "Their son wanted to quit school for videos, but his father strictly forbade it and his wife agreed.",
       "Their son has bad grades, so his parents took his camera away."
     ]
   },
@@ -85,7 +85,7 @@
     "answer": "After the night quake they fled to the park; nobody was hurt, but the building cracked.",
     "distractors": [
       "After the night quake they stayed in the apartment because the building had no damage.",
-      "After the night quake one of the neighbors was badly hurt in the park.",
+      "After the night quake they fled to the park, where one of the neighbors was badly hurt in a fall.",
       "A truck crashed into the building at night and the books fell off the shelf."
     ]
   },

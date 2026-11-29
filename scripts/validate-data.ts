@@ -553,6 +553,19 @@ function checkSummaries(where: string, answer: unknown, distractors: unknown) {
   if (Math.max(...counts) > 2 * Math.min(...counts)) fail(where, `summary lengths ${counts.join('/')} give the answer away`)
 }
 
+/**
+ * The right summary may be the longest of the four in at most 40 % of a level's texts (chance is 25 %): otherwise
+ * picking the longest one would pass without reading. Slovak and English are checked apart.
+ */
+function checkAnswerLengths(label: string, items: { id: string; answer: string; distractors: string[] }[], levelOf: (id: string) => Level | undefined) {
+  for (const level of LEVELS) {
+    const ofLevel = items.filter((g) => levelOf(g.id) === level && isNonEmpty(g.answer) && Array.isArray(g.distractors))
+    const longest = ofLevel.filter((g) => g.distractors.every((d) => g.answer.length > d.length)).map((g) => g.id)
+    const allowed = Math.ceil(ofLevel.length * 0.4)
+    if (longest.length > allowed) fail(`${label} ${level}`, `the right summary is the longest in ${longest.length} of ${ofLevel.length} (at most ${allowed}): ${longest.join(', ')}`)
+  }
+}
+
 checkUniqueIds(gists, 'gists')
 for (const g of gists) {
   const where = `gists[${g.id}]`
@@ -570,6 +583,8 @@ for (const g of gists) {
   }
   checkSummaries(where, g.answer, g.distractors)
 }
+const gistLevel = new Map(gists.map((g) => [g.id, g.level]))
+checkAnswerLengths('gists', gists, (id) => gistLevel.get(id))
 
 // ---------- guided path (src/data/path.json) ----------
 
@@ -645,6 +660,7 @@ const enGists = loadEnDir<GistEn>('gists')
     checkSummaries(where, e.answer, e.distractors)
   }
   for (const g of gists) if (!enGistIds.has(g.id)) fail(`gists[${g.id}]`, 'no English in en/gists')
+  checkAnswerLengths('en/gists', enGists, (id) => gistLevel.get(id))
 }
 
 const isTextList = (v: unknown): v is string[] => Array.isArray(v) && v.length > 0 && v.every(isNonEmpty)

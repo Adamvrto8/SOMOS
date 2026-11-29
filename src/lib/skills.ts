@@ -28,12 +28,20 @@ export const typesOfSkill = (skill: Skill): ExerciseType[] =>
 
 export const isSkill = (value: unknown): value is Skill => (SKILLS as readonly unknown[]).includes(value)
 
+/** The groups with at least one of the exercises offered (no Čítanie under Spain, which has no short texts). */
+export const offeredSkills = (offered: readonly ExerciseType[]): Skill[] =>
+  SKILLS.filter((skill) => offered.some((type) => SKILL_OF[type] === skill))
+
 /** The skill of an attempt's exercise; undefined for reviews ("review") and unknown values from old data. */
 export const skillOfExercise = (exercise: string): Skill | undefined =>
   Object.hasOwn(SKILL_OF, exercise) ? SKILL_OF[exercise as ExerciseType] : undefined
 
 // The group picked in Cvičiť, per device only (not synced, not in the backup).
 export type SkillFilter = Skill | 'all'
+
+/** The group to filter by: a stored one with nothing offered (Čítanie, then Spain) shows every exercise. */
+export const shownSkill = (skill: SkillFilter, offered: readonly ExerciseType[]): SkillFilter =>
+  skill === 'all' || offeredSkills(offered).includes(skill) ? skill : 'all'
 const STORAGE_KEY = 'somos-practice-skill'
 const listeners = new Set<() => void>()
 

@@ -5,7 +5,7 @@
     "sk": "Keď firma oznámila, že môžeme navždy pracovať z domu, zdalo sa mi to ako sen. Prvé mesiace som ušetrila čas aj peniaze a konečne som mohla v pokoji raňajkovať. Postupne som sa však začala cítiť izolovaná: s kolegami som sa rozprávala len cez videohovory a z bytu som skoro nevychádzala. Teraz chodím do kancelárie dva dni v týždni, hoci ma nikto nenúti. Keby mi pred rokom niekto povedal, že mi bude chýbať doprava, neverila by som mu.",
     "level": "B2",
     "topics": ["work", "tech", "emotions"],
-    "answer": "Práca z domu ju najprv tešila, ale cítila sa sama, tak dobrovoľne chodí do kancelárie.",
+    "answer": "Doma sa cítila osamelá, a tak dobrovoľne chodí do kancelárie.",
     "distractors": [
       "Práca z domu ju najprv tešila, ale firma ju prinútila vrátiť sa do kancelárie.",
       "Práca z domu ju od začiatku trápila, ale teraz si ju konečne užíva.",
@@ -33,7 +33,7 @@
     "topics": ["family", "emotions"],
     "answer": "Dedko o ťažkom detstve mlčal, kým vnukovi pred smrťou neukázal, kde pracoval ako dieťa.",
     "distractors": [
-      "Dedko rád rozprával o šťastnom detstve a raz vnuka vzal do svojej dediny.",
+      "Dedko rád a často rozprával o šťastnom detstve na vidieku a raz vnuka vzal do svojej dediny.",
       "Vnuk zistil, že dedko v detstve pracoval, z listov, ktoré našiel po jeho smrti.",
       "Dedko chcel ísť do dediny kúpiť starý dom, v ktorom sa narodil."
     ]
@@ -60,7 +60,7 @@
     "answer": "Zábudlivosť spôsoboval nedostatok spánku; keď spí viac, cíti sa oveľa lepšie.",
     "distractors": [
       "Zábudlivosť spôsobovala choroba, ktorú jej lekárka zistila a lieči liekmi.",
-      "Zábudlivosť spôsoboval nedostatok spánku, ale ani osem hodín jej nepomohlo.",
+      "Zábudlivosť spôsoboval nedostatok spánku, ale ani osem hodín denne jej vôbec nepomohlo.",
       "Lekárka jej odporučila piť viac kávy, aby sa cez deň lepšie sústredila."
     ]
   },
@@ -73,7 +73,7 @@
     "answer": "Syn chcel nechať školu kvôli videám; dohodli sa, že bude študovať a dostane kameru.",
     "distractors": [
       "Syn chcel nechať školu kvôli videám a rodičia mu to nakoniec dovolili.",
-      "Syn chcel nechať školu kvôli videám, ale otec mu všetko prísne zakázal.",
+      "Syn chcel nechať školu kvôli videám, ale otec mu to prísne zakázal a manželka s ním súhlasila.",
       "Syn má zlé známky, a preto mu rodičia vzali kameru."
     ]
   },
@@ -112,7 +112,7 @@
     "answer": "Po nočnom zemetrasení utiekli do parku; nikto sa nezranil, ale budova má praskliny.",
     "distractors": [
       "Po nočnom zemetrasení zostali v byte, lebo budova nemala žiadne škody.",
-      "Po nočnom zemetrasení sa jeden zo susedov vážne zranil v parku.",
+      "Po nočnom zemetrasení utiekli do parku, kde sa jeden zo susedov vážne zranil pri páde.",
       "Nákladiak v noci narazil do budovy a popadali knihy z knižnice."
     ]
   },

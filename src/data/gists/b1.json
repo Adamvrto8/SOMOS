@@ -35,7 +35,7 @@
     "distractors": [
       "Sestra chce študovať v Nemecku a rodičia sú z toho nadšení.",
       "Sestra už v Nemecku študuje a chce sa vrátiť domov.",
-      "Rodičia chcú poslať sestru do Nemecka, ale ona nechce ísť."
+      "Rodičia chcú poslať sestru študovať do Nemecka, ale ona sa bojí ísť tak ďaleko sama."
     ]
   },
   {
@@ -60,7 +60,7 @@
     "answer": "Našli slušný byt bez výťahu a vezmú ho, ak bude nájom nižší.",
     "distractors": [
       "Našli lacný byt blízko práce a hneď podpísali zmluvu.",
-      "Našli byt s výťahom, ale majiteľ nájom znížiť nechce.",
+      "Našli byt s výťahom v Narvarte, ale majiteľ nájom znížiť nechce, tak hľadajú ďalej.",
       "Hľadajú dom na predaj, lebo prenájom je v meste pridrahý."
     ]
   },
@@ -73,7 +73,7 @@
     "answer": "Bez sociálnych sietí lepšie spí a viac číta, hoci niečo zmešká.",
     "distractors": [
       "Bez sociálnych sietí nevydržala ani týždeň a už sa vrátila.",
-      "Bez sociálnych sietí horšie spí, lebo jej chýbajú kamaráti.",
+      "Bez sociálnych sietí horšie spí, lebo jej chýbajú kamaráti a stále myslí na mobil.",
       "Kamaráti ju prehovorili, aby si vymazala sociálne siete."
     ]
   },
@@ -111,7 +111,7 @@
     "topics": ["school", "work", "time"],
     "answer": "Ranné hodiny angličtiny s Írom si obľúbil a chce zvládnuť pohovor.",
     "distractors": [
-      "Ranné hodiny angličtiny s Írom ho nebavia a chce s nimi skončiť.",
+      "Ranné hodiny angličtiny s Írom ho nebavia a chce s nimi skončiť ešte pred decembrom.",
       "Večerné hodiny angličtiny má v Írsku, kam sa presťahoval za prácou.",
       "Učí angličtinu írskeho študenta, ktorý chce v decembri pohovor."
     ]
@@ -124,7 +124,7 @@
     "topics": ["city", "home", "emotions"],
     "answer": "Susedia v noci rušili, no po milom odkaze sa ospravedlnili a priniesli koláč.",
     "distractors": [
-      "Susedia v noci rušili a po odkaze sa urazili a nezdravia ho.",
+      "Susedia v noci rušili a po jeho odkaze sa urazili, takže ho teraz na chodbe nezdravia.",
       "Susedia ho pozvali na párty, ale on nemohol prísť, lebo spal.",
       "Susedia mu nechali odkaz, lebo on mal v noci hlučnú párty."
     ]

@@ -244,7 +244,7 @@ test('Cvičiť is a hub: where to go on, the shortcuts and every exercise', asyn
   await expect(page.getByRole('link', { name: 'Gramatika', exact: true })).toBeVisible()
   // Chyby only once there are some.
   await expect(page.getByRole('link', { name: /Chyby/ })).toHaveCount(0)
-  await expect(page.getByRole('region', { name: 'Cvičenia' }).getByRole('listitem')).toHaveCount(11)
+  await expect(page.getByRole('region', { name: 'Cvičenia' }).getByRole('listitem')).toHaveCount(12)
 
   // A tile opens its exercise; the tab bar leads back to the hub from there.
   await page.getByRole('region', { name: 'Cvičenia' }).getByRole('link', { name: /Doplňovačka/ }).tap()
@@ -294,10 +294,10 @@ test('the skill chips in Cvičiť filter the exercises, are kept and step aside 
   const list = page.getByRole('region', { name: 'Cvičenia' })
   const items = list.getByRole('listitem')
   const chips = page.getByRole('group', { name: 'Skupiny cvičení' })
-  await expect(chips.getByRole('button')).toHaveText(['Všetko', 'Slovná zásoba', 'Gramatika', 'Písanie', 'Počúvanie a hovorenie'])
+  await expect(chips.getByRole('button')).toHaveText(['Všetko', 'Slovná zásoba', 'Gramatika', 'Písanie', 'Počúvanie a hovorenie', 'Čítanie'])
   await expect(chips.getByRole('button', { name: 'Všetko' })).toHaveAttribute('aria-pressed', 'true')
   // In Všetko every card names its group.
-  await expect(items).toHaveCount(11)
+  await expect(items).toHaveCount(12)
   await expect(items.first()).toContainText('Slovná zásobaDoplňovačka')
 
   // Gramatika: just its four exercises, in the order of the whole list, without the group on the cards.
@@ -315,12 +315,12 @@ test('the skill chips in Cvičiť filter the exercises, are kept and step aside 
   // Arranging works on the whole list: the chips step aside and come back after Hotovo.
   await button(page, 'Upraviť poradie').tap()
   await expect(chips).toHaveCount(0)
-  await expect(items).toHaveCount(11)
+  await expect(items).toHaveCount(12)
   await button(page, 'Hotovo').tap()
   await expect(items).toHaveCount(4)
 
   await chips.getByRole('button', { name: 'Všetko' }).tap()
-  await expect(items).toHaveCount(11)
+  await expect(items).toHaveCount(12)
 })
 
 test('an exercise shows its lessons as a grid; the picked topic and level come back on its tile', async ({ page }) => {

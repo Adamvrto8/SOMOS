@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { EXERCISE_TYPES } from './exerciseOrder'
-import { isSkill, SKILL_OF, SKILLS, skillOfExercise, typesOfSkill } from './skills'
+import { isSkill, offeredSkills, shownSkill, SKILL_OF, SKILLS, skillOfExercise, typesOfSkill } from './skills'
 import { bySkill } from './stats'
 
 describe('skill groups', () => {
@@ -25,6 +25,22 @@ describe('skill groups', () => {
     expect(skillOfExercise('review')).toBeUndefined()
     expect(skillOfExercise('toString')).toBeUndefined()
     expect(skillOfExercise('builder')).toBe('writing')
+  })
+})
+
+describe('skills offered', () => {
+  const withoutGist = EXERCISE_TYPES.filter((type) => type !== 'gist')
+
+  it('leaves out a group none of whose exercises is offered (Čítanie under Spain)', () => {
+    expect(offeredSkills(EXERCISE_TYPES)).toEqual(SKILLS)
+    expect(offeredSkills(withoutGist)).not.toContain('reading')
+  })
+
+  it('shows every exercise when the stored group has none offered', () => {
+    expect(shownSkill('reading', EXERCISE_TYPES)).toBe('reading')
+    expect(shownSkill('reading', withoutGist)).toBe('all')
+    expect(shownSkill('grammar', withoutGist)).toBe('grammar')
+    expect(shownSkill('all', withoutGist)).toBe('all')
   })
 })
 

@@ -31,7 +31,7 @@
     "sk": "Keď som bola malá, bývala som so starými rodičmi vo veľkom dome v Pueble. Dom mal dvor s citrónovníkom. Každé popoludnie som sa tam hrala s bratrancami. Teraz bývam v malom byte a ten dvor mi veľmi chýba.",
     "level": "A2",
     "topics": ["home", "family"],
-    "answer": "V detstve sa hrávala na dvore u starých rodičov a teraz jej chýba.",
+    "answer": "Chýba jej dvor starých rodičov, kde sa ako dieťa hrávala.",
     "distractors": [
       "V detstve bývala v malom byte a teraz má dom s dvorom.",
       "Starí rodičia jej teraz chýbajú, lebo sa presťahovali do bytu.",
@@ -47,7 +47,7 @@
     "answer": "Prvý deň v práci prišla neskoro, ale všetci ju prijali milo.",
     "distractors": [
       "Prvý deň v práci prišla načas, ale šéfka bola nepríjemná.",
-      "Prvý deň v práci prišla neskoro a šéfka sa na ňu nahnevala.",
+      "Prvý deň v práci prišla neskoro a šéfka sa na ňu pred všetkými nahnevala.",
       "Prvý deň v škole sa pokazilo metro, tak zostala doma."
     ]
   },
@@ -59,7 +59,7 @@
     "topics": ["health", "body", "emotions"],
     "answer": "Syn si zlomil ruku, no teraz ho teší, že mu kamaráti píšu na sadru.",
     "distractors": [
-      "Syn si zlomil ruku a teraz je smutný, lebo nemôže za kamarátmi.",
+      "Syn si zlomil ruku a teraz je smutný, lebo so sadrou nemôže chodiť von za kamarátmi.",
       "Syn spadol z bicykla, ale lekár povedal, že ruka nie je zlomená.",
       "Kamarát si zlomil ruku a syn mu napísal meno na sadru."
     ]
@@ -86,7 +86,7 @@
     "answer": "Štvrť sa zmenila: je krajšia, ale staré obchody nahradili drahšie.",
     "distractors": [
       "Štvrť sa vôbec nezmenila a pekáreň je stále na rohu.",
-      "Štvrť sa zmenila a susedia hovoria, že je teraz lacnejšia.",
+      "Štvrť sa zmenila: otvorili nové obchody a susedia hovoria, že je teraz lacnejšia.",
       "Na rohu zavreli kaviareň a otvorili pekáreň a papiernictvo."
     ]
   },
@@ -111,7 +111,7 @@
     "topics": ["food", "family"],
     "answer": "Recept na studený ibištekový nápoj, ktorý babka robievala v nedeľu.",
     "distractors": [
-      "Recept na horúci ibištekový čaj, ktorý sa pije hneď bez cukru.",
+      "Recept na horúci ibištekový čaj, ktorý sa pije hneď, bez cukru a bez ľadu.",
       "Babka v nedeľu kupovala ibištekový nápoj na trhu.",
       "Recept na limonádu, ktorá musí byť cez noc v chladničke."
     ]
@@ -124,7 +124,7 @@
     "topics": ["time", "tech", "work"],
     "answer": "Vybitý mobil ho nezobudil, prišiel neskoro, ale nikomu to nevadilo.",
     "distractors": [
-      "Vybitý mobil ho nezobudil a šéf sa na porade veľmi hneval.",
+      "Vybitý mobil ho nezobudil, prišiel neskoro a šéf sa naňho na porade veľmi hneval.",
       "Budík zazvonil o deviatej, tak sa stihol v pokoji naraňajkovať.",
       "Zobudil sa načas, ale mobil sa mu pokazil cestou na poradu."
     ]

@@ -26,7 +26,7 @@
     "distractors": [
       "Her sister wants to study in Germany and the parents are thrilled.",
       "Her sister already studies in Germany and wants to come home.",
-      "The parents want to send her sister to Germany, but she doesn't want to go."
+      "The parents want to send her sister to study in Germany, but she's afraid to go so far alone."
     ]
   },
   {
@@ -34,7 +34,7 @@
     "en": "The doctor told me I have high cholesterol. He recommended that I stop eating so much red meat and exercise at least three times a week. At first it seemed impossible, but I've been walking every morning for a month now. In two months I'll have to get another test.",
     "answer": "The doctor advised changes for his cholesterol, and he's been walking every morning for a month.",
     "distractors": [
-      "Because of high cholesterol the doctor banned all exercise and gave him pills.",
+      "Because of his high cholesterol, the doctor banned all exercise and gave him pills instead.",
       "The doctor said his cholesterol is fine and he can eat meat.",
       "Because of high cholesterol he already had a second test and is healthy."
     ]
@@ -45,7 +45,7 @@
     "answer": "They found a decent flat with no elevator and will take it if the rent drops.",
     "distractors": [
       "They found a cheap apartment near work and signed the lease right away.",
-      "They found an apartment with an elevator, but the owner won't lower the rent.",
+      "They found a flat with an elevator in Narvarte, but the owner won't lower the rent, so they keep looking.",
       "They're looking for a house to buy because renting in the city is too expensive."
     ]
   },
@@ -55,7 +55,7 @@
     "answer": "Without social media she sleeps better and reads more, though she misses some news.",
     "distractors": [
       "Without social media she didn't last a week and has already gone back.",
-      "Without social media she sleeps worse because she misses her friends.",
+      "Without social media she sleeps worse, because she misses her friends and keeps thinking of her phone.",
       "Her friends talked her into deleting her social media."
     ]
   },
@@ -84,7 +84,7 @@
     "en": "Since January I've been studying English online with a teacher from Ireland. The classes are at seven in the morning, because for him it's already noon. At first it was hard for me to wake up, but now it's my favorite part of the day. My goal is to be able to do a job interview in English in December.",
     "answer": "He's come to love his early English classes with an Irishman and aims for an interview.",
     "distractors": [
-      "He doesn't enjoy his early English classes with an Irishman and wants to quit.",
+      "He doesn't enjoy his early English classes with an Irishman and wants to quit before December.",
       "He takes evening English classes in Ireland, where he moved for work.",
       "He teaches English to an Irish student who has an interview in December."
     ]
@@ -94,7 +94,7 @@
     "en": "Last night the upstairs neighbors had a party until three in the morning. I couldn't sleep, so today I left them a very friendly note on the door. An hour ago they rang the bell: they apologized and gave me a cake. I think next time they'll invite me to the party.",
     "answer": "The neighbors were noisy, but after a kind note they apologized and brought a cake.",
     "distractors": [
-      "The neighbors were noisy, and after the note they got offended and stopped greeting him.",
+      "The neighbors were noisy, and after his note they got offended, so now they don't greet him.",
       "The neighbors invited him to the party, but he couldn't come because he was asleep.",
       "The neighbors left him a note because he had a loud party at night."
     ]

@@ -14,7 +14,7 @@
     "en": "My brother Diego is twenty and lives with us. He always eats in the kitchen and never washes the dishes. My mom is a bit tired of it.",
     "answer": "Her brother lives at home, never does the dishes, and mom isn't happy about it.",
     "distractors": [
-      "Her brother lives alone and mom goes over to wash his dishes.",
+      "Her brother lives alone in a rented room, but mom goes over every day to wash his dishes.",
       "Her brother always does the dishes and mom is delighted with him.",
       "Mom is tired because her brother works a lot in a restaurant."
     ]
@@ -46,7 +46,7 @@
     "distractors": [
       "Dad works at the hospital until night, so he never has lunch with them.",
       "Dad starts early at a school, so he has lunch at work.",
-      "Dad only works at the hospital on weekends and is home otherwise."
+      "Dad only works at the hospital on weekends, so on weekdays he has lunch with the family."
     ]
   },
   {
@@ -64,7 +64,7 @@
     "en": "Hi! My name is Kevin and I'm from Canada. I'm in Oaxaca for two weeks and I'm learning Spanish at a school downtown.",
     "answer": "Kevin from Canada is in Oaxaca for two weeks, learning Spanish.",
     "distractors": [
-      "Kevin from Oaxaca is studying English in Canada for two weeks.",
+      "Kevin from Oaxaca is in Canada for two weeks, learning English at a school there.",
       "Kevin from Canada is teaching English at a school in Oaxaca for two weeks.",
       "Kevin from Canada has lived in Oaxaca for two years and works there."
     ]
@@ -95,7 +95,7 @@
     "answer": "The new phone takes good photos, but needs charging twice a day.",
     "distractors": [
       "The new phone takes bad photos, but the battery lasts several days.",
-      "The new phone takes good photos and only needs charging once a week.",
+      "The new phone takes good photos and the battery lasts a week, so he only charges it on Sundays.",
       "He wants a four-thousand-peso phone because his old one takes bad photos."
     ]
   }

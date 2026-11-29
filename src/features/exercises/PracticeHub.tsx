@@ -15,7 +15,7 @@ import { duelsAvailable } from '../../lib/duel/backend'
 import { useMistakes } from '../../lib/mistakes'
 import { useOnboarding } from '../../lib/onboarding'
 import { nextStep, usePathState } from '../../lib/path'
-import { setPracticeSkill, SKILL_OF, SKILLS, usePracticeSkill } from '../../lib/skills'
+import { offeredSkills, setPracticeSkill, shownSkill, SKILL_OF, usePracticeSkill } from '../../lib/skills'
 import { continueLesson } from '../home/continueLesson'
 import { exerciseInfo, EXERCISES, filterToParams, isLessonGroup, LEVELS, selectionLabel } from './exercises'
 
@@ -94,7 +94,8 @@ function ExerciseList() {
   const progression = useLessonProgression()
   const order = useExerciseOrder()
   const lastPlayed = useLiveQuery(() => loadLastPlayed(EXERCISE_TYPES), [])
-  const skill = usePracticeSkill()
+  // A stored group with nothing offered here (Čítanie under Spain) shows every exercise.
+  const skill = shownSkill(usePracticeSkill(), EXERCISES.map((e) => e.type))
   const [editing, setEditing] = useState(false)
   // By recency the list waits for the attempts, so it does not jump into place.
   if (order.mode === 'recent' && !lastPlayed) return null
@@ -138,7 +139,7 @@ function ExerciseList() {
       </div>
       {!editing && (
         <div role="group" aria-label={text.skills.label} className="mb-3 flex flex-wrap gap-2">
-          {(['all', ...SKILLS.filter((s) => EXERCISES.some((e) => SKILL_OF[e.type] === s))] as const).map((s) => (
+          {(['all', ...offeredSkills(EXERCISES.map((e) => e.type))] as const).map((s) => (
             <Chip key={s} selected={skill === s} onClick={() => setPracticeSkill(s)}>
               {text.skills[s]}
             </Chip>

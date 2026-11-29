@@ -22,7 +22,7 @@
   {
     "id": "g103",
     "en": "When I was a girl, I lived with my grandparents in a big house in Puebla. The house had a patio with a lemon tree. Every afternoon I played there with my cousins. Now I live in a small apartment and I really miss that patio.",
-    "answer": "As a child she played in her grandparents' patio, and now she misses it.",
+    "answer": "She misses her grandparents' patio, where she played as a child.",
     "distractors": [
       "As a child she lived in a small apartment, and now she has a house with a patio.",
       "She misses her grandparents now because they moved to an apartment.",
@@ -35,7 +35,7 @@
     "answer": "She was late on her first day at work, but everyone was kind to her.",
     "distractors": [
       "She was on time on her first day at work, but her boss was unpleasant.",
-      "She was late on her first day at work and her boss got angry with her.",
+      "She was late on her first day at work and her boss got angry with her in front of everyone.",
       "On her first day of school the subway broke down, so she stayed home."
     ]
   },
@@ -44,7 +44,7 @@
     "en": "A week ago my son fell off his bike and broke his arm. He cried a lot at the hospital, but the doctor gave him a blue cast. Now all his friends want to write their names on the cast, and he's very happy.",
     "answer": "Her son broke his arm, but now he loves his friends signing his cast.",
     "distractors": [
-      "Her son broke his arm and is sad now because he can't see his friends.",
+      "Her son broke his arm and is sad, because with the cast he can't go out with his friends.",
       "Her son fell off his bike, but the doctor said the arm isn't broken.",
       "A friend broke his arm and her son signed his cast."
     ]
@@ -65,7 +65,7 @@
     "answer": "The neighborhood changed: it's prettier, but pricier shops replaced the old ones.",
     "distractors": [
       "The neighborhood hasn't changed at all and the bakery is still on the corner.",
-      "The neighborhood changed and the neighbors say it's cheaper now.",
+      "The neighborhood changed: new shops opened and the neighbors say it's cheaper now.",
       "The café on the corner closed and a bakery and a stationery shop opened."
     ]
   },
@@ -84,7 +84,7 @@
     "en": "To make agua de jamaica, boil a liter of water with hibiscus flowers. Then leave the water in the fridge for an hour. Add sugar and serve it with lots of ice. My grandmother always made it on Sundays.",
     "answer": "A recipe for a cold hibiscus drink that grandma used to make on Sundays.",
     "distractors": [
-      "A recipe for hot hibiscus tea that you drink right away without sugar.",
+      "A recipe for hot hibiscus tea that you drink right away, with no sugar and no ice.",
       "Grandma used to buy the hibiscus drink at the market on Sundays.",
       "A recipe for lemonade that has to stay in the fridge overnight."
     ]
@@ -94,7 +94,7 @@
     "en": "This morning my alarm didn't go off because my phone's battery died. I woke up at nine and ran out without breakfast. I got to the meeting ten minutes late, and nobody said anything.",
     "answer": "A dead phone didn't wake him, he was late, but nobody minded.",
     "distractors": [
-      "A dead phone didn't wake him, and his boss got very angry at the meeting.",
+      "A dead phone made him late, and his boss got very angry with him at the meeting.",
       "The alarm went off at nine, so he had a relaxed breakfast.",
       "He woke up on time, but his phone broke on the way to the meeting."
     ]

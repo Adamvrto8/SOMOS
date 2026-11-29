@@ -20,7 +20,7 @@
     "topics": ["family", "home"],
     "answer": "Brat býva doma, neumýva riad a mama z toho nie je nadšená.",
     "distractors": [
-      "Brat býva sám a mama mu chodí umývať riad.",
+      "Brat býva sám v podnájme, ale mama mu každý deň chodí umývať riad.",
       "Brat vždy umýva riad a mama je z neho nadšená.",
       "Mama je unavená, lebo brat veľa pracuje v reštaurácii."
     ]
@@ -61,7 +61,7 @@
     "distractors": [
       "Otec pracuje v nemocnici do noci, a preto s rodinou neobeduje.",
       "Otec začína v škole skoro, a preto obeduje v práci.",
-      "Otec pracuje v nemocnici len cez víkend, inak je doma."
+      "Otec pracuje v nemocnici len cez víkend, a preto cez týždeň obeduje s rodinou."
     ]
   },
   {
@@ -85,7 +85,7 @@
     "topics": ["greetings", "travel"],
     "answer": "Kevin z Kanady je na dva týždne v Oaxace a učí sa španielčinu.",
     "distractors": [
-      "Kevin z Oaxacy dva týždne študuje angličtinu v Kanade.",
+      "Kevin z Oaxacy je na dva týždne v Kanade a v škole sa tam učí angličtinu.",
       "Kevin z Kanady učí dva týždne angličtinu v škole v Oaxace.",
       "Kevin z Kanady žije v Oaxace už dva roky a pracuje tam."
     ]
@@ -125,7 +125,7 @@
     "answer": "Nový mobil dobre fotí, ale batériu treba nabíjať dvakrát denne.",
     "distractors": [
       "Nový mobil zle fotí, ale batéria vydrží niekoľko dní.",
-      "Nový mobil dobre fotí a batériu stačí nabiť raz za týždeň.",
+      "Nový mobil dobre fotí a batéria vydrží celý týždeň, takže ho nabíja len v nedeľu.",
       "Chce si kúpiť mobil za štyritisíc pesos, lebo starý zle fotí."
     ]
   }

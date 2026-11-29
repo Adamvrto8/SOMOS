@@ -1,6 +1,10 @@
 # Porozumenie textu (cvičenie `gist`) — návrh
 
-Dátum: 2026-11-29 · Stav: schválený v chate, čaká na kontrolu specu · Vetva `gist` (worktree `C:\CODE\SOMOS-gist`)
+Dátum: 2026-11-29 · Vetva `gist` (worktree `C:\CODE\SOMOS-gist`)
+
+**Stav (2026-11-29):** postavené podľa plánu `docs/superpowers/plans/2026-11-29-gist-exercise.md`: cvičenie, chip
+Čítanie, pilot 40 textov (10 na úroveň) so slovenčinou aj angličtinou. Ostáva: Adamova kontrola štýlu textov a test na
+telefóne, potom dávky podľa tém (~5 na tému × úroveň). Cesta, Zmiešané cvičenie, Testy a Duel neskôr.
 
 ## 1. Cieľ
 
