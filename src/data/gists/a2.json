@@ -1,0 +1,15 @@
+[
+  {
+    "id": "g101",
+    "es": "El sábado fuimos al tianguis para comprar fruta. Había mucha gente y no encontramos mangos. Al final compramos papayas y regresamos a casa en camión.",
+    "sk": "V sobotu sme išli na trh kúpiť ovocie. Bolo tam veľa ľudí a mangá sme nenašli. Nakoniec sme kúpili papáje a domov sme sa vrátili autobusom.",
+    "level": "A2",
+    "topics": ["shopping", "food"],
+    "answer": "Na trhu nemali mangá, tak kúpili papáje a vrátili sa autobusom.",
+    "distractors": [
+      "Na trhu kúpili veľa mangov a domov sa vrátili autobusom.",
+      "Na trh pôjdu až v sobotu, lebo chcú kúpiť mangá a papáje.",
+      "Na trhu bolo prázdno, tak nekúpili nič a vrátili sa pešo."
+    ]
+  }
+]

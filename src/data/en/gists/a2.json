@@ -1,0 +1,12 @@
+[
+  {
+    "id": "g101",
+    "en": "On Saturday we went to the street market to buy fruit. It was crowded and we didn't find any mangoes. In the end we bought papayas and went home by bus.",
+    "answer": "The market had no mangoes, so they bought papayas and took the bus home.",
+    "distractors": [
+      "They bought lots of mangoes at the market and took the bus home.",
+      "They'll go to the market on Saturday to buy mangoes and papayas.",
+      "The market was empty, so they bought nothing and walked home."
+    ]
+  }
+]

@@ -1,5 +1,5 @@
 import { english, sourceById, variant } from '../data'
-import type { Cloze, Level, Sentence, SourceRef, Tip, Topic, Verb, Word } from '../data/types'
+import type { Cloze, Gist, Level, Sentence, SourceRef, Tip, Topic, Verb, Word } from '../data/types'
 import { getLanguage } from './language'
 
 // The teaching content in the learner's language. The only place that knows there are two:
@@ -37,6 +37,17 @@ export function verbTranslations(verb: Verb): string[] {
 
 export function sentenceTranslation(sentence: Sentence): string {
   return (isEnglish() && english.sentences.get(sentence.id)?.en) || sentence.sk
+}
+
+/** The four summaries of a short text in the learner's language: the right one first, then the three that do not fit. */
+export function gistSummaries(gist: Gist): string[] {
+  const entry = isEnglish() ? english.gists.get(gist.id) : undefined
+  return entry ? [entry.answer, ...entry.distractors] : [gist.answer, ...gist.distractors]
+}
+
+/** The whole text in the learner's language, shown once it is answered. */
+export function gistTranslation(gist: Gist): string {
+  return (isEnglish() && english.gists.get(gist.id)?.en) || gist.sk
 }
 
 /** The hint to show for a blank. tipFor() keeps reading the base hint, which decides the grammar tip. */

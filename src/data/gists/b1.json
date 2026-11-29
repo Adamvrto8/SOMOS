@@ -1,0 +1,15 @@
+[
+  {
+    "id": "g201",
+    "es": "Mi jefe me preguntó si podía trabajar el domingo. Le dije que no podía, porque era el cumpleaños de mi abuela. Pensé que se iba a enojar, pero me contestó que no había problema. Al final, mi compañero Luis cubrió mi turno.",
+    "sk": "Šéf sa ma spýtal, či môžem pracovať v nedeľu. Povedal som mu, že nemôžem, lebo mala narodeniny stará mama. Myslel som si, že sa nahnevá, ale odpísal, že to nevadí. Nakoniec za mňa zmenu zobral kolega Luis.",
+    "level": "B1",
+    "topics": ["work", "family"],
+    "answer": "V nedeľu nepracoval kvôli babke, šéf to prijal a zastúpil ho Luis.",
+    "distractors": [
+      "V nedeľu musel pracovať, lebo šéf mu odmietol dať voľno na oslavu.",
+      "V nedeľu nepracoval kvôli babke a šéf sa na neho veľmi nahneval.",
+      "V nedeľu zastúpil kolegu Luisa, ktorý mal oslavu narodenín babky."
+    ]
+  }
+]

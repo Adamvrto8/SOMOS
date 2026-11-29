@@ -217,6 +217,24 @@ export interface SentenceEn {
   hints?: (string | null)[] // one per cloze; null keeps the base hint ("tener · yo · pretérito")
 }
 
+/** A short text of Porozumenie textu (docs/superpowers/specs/2026-11-29-gist-exercise-design.md). */
+export interface Gist {
+  id: string // "g001"…
+  es: string // 2–6 sentences
+  sk: string // the whole text in Slovak, shown after the answer
+  level: Level
+  topics: string[]
+  answer: string // the Slovak summary that fits
+  distractors: string[] // 3 Slovak summaries, each wrong in one point
+}
+
+export interface GistEn {
+  id: string
+  en: string
+  answer: string
+  distractors: string[]
+}
+
 export interface TopicEn {
   id: string
   en: string

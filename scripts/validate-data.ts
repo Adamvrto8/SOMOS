@@ -1,7 +1,7 @@
 // Validates static content in src/data. Run with `npm run validate:data`.
 // Exits with code 1 and lists every problem if anything is wrong.
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
-import type { Cloze, Grammar, ImperativePerson, Level, PathEntry, Person, Sentence, SentenceEn, Source, SpanishVariant, Tense, Tip, TipEn, Topic, TopicEn, Verb, VerbEn, Word, WordEn } from '../src/data/types.ts'
+import type { Cloze, Gist, GistEn, Grammar, ImperativePerson, Level, PathEntry, Person, Sentence, SentenceEn, Source, SpanishVariant, Tense, Tip, TipEn, Topic, TopicEn, Verb, VerbEn, Word, WordEn } from '../src/data/types.ts'
 import {
   deriveCondicional,
   deriveImperativo,
@@ -521,6 +521,56 @@ for (const s of sentences) {
   })
 }
 
+// ---------- short texts of Porozumenie textu (src/data/gists) ----------
+
+/** Sentences and the target word count by level; the count may be off by half. */
+const GIST_LENGTH: Record<Level, { sentences: [number, number]; words: number }> = {
+  A1: { sentences: [2, 3], words: 25 },
+  A2: { sentences: [3, 4], words: 40 },
+  B1: { sentences: [4, 5], words: 60 },
+  B2: { sentences: [5, 6], words: 80 },
+}
+const gistFiles = existsSync(new URL('gists/', DATA)) ? readdirSync(new URL('gists/', DATA)).filter((f) => f.endsWith('.json')).sort() : []
+const gists = gistFiles.flatMap((file) => {
+  const items = readJson(new URL(`gists/${file}`, DATA)) as Gist[]
+  const level = file.replace('.json', '').toUpperCase()
+  for (const g of items) if (g.level !== level) fail(`gists/${file}[${g.id}]`, `level ${g.level} in the ${level} file`)
+  return items
+})
+const wordCount = (text: string) => text.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length
+// A sentence ends with . ! ? or … followed by a space or the end ("¿Vienes? Sí." = 2).
+const sentenceCount = (text: string) => text.trim().split(/(?<=[.!?…])\s+/).filter(Boolean).length
+
+/** Four different, non-empty summaries of up to 20 words, none more than twice as long as another. */
+function checkSummaries(where: string, answer: unknown, distractors: unknown) {
+  if (!isNonEmpty(answer) || !Array.isArray(distractors) || distractors.length !== 3 || !distractors.every(isNonEmpty)) {
+    return fail(where, 'needs an answer and 3 distractors')
+  }
+  const all = [answer, ...(distractors as string[])]
+  if (new Set(all.map((s) => s.trim().toLowerCase())).size !== 4) fail(where, 'the four summaries must differ')
+  const counts = all.map(wordCount)
+  if (Math.max(...counts) > 20) fail(where, 'a summary has more than 20 words')
+  if (Math.max(...counts) > 2 * Math.min(...counts)) fail(where, `summary lengths ${counts.join('/')} give the answer away`)
+}
+
+checkUniqueIds(gists, 'gists')
+for (const g of gists) {
+  const where = `gists[${g.id}]`
+  if (!/^g\d{3,}$/.test(g.id)) fail(where, 'id must be g001…')
+  checkLevel(where, g.level)
+  checkTopics(where, g.topics, true)
+  if (!isNonEmpty(g.es) || !isNonEmpty(g.sk)) fail(where, 'needs es and sk')
+  checkSpanish(where, g.es)
+  const length = GIST_LENGTH[g.level]
+  if (length && isNonEmpty(g.es)) {
+    const n = sentenceCount(g.es)
+    if (n < length.sentences[0] || n > length.sentences[1]) fail(where, `${n} sentences, ${g.level} wants ${length.sentences.join('–')}`)
+    const w = wordCount(g.es)
+    if (w < length.words * 0.5 || w > length.words * 1.5) fail(where, `${w} words, ${g.level} wants about ${length.words}`)
+  }
+  checkSummaries(where, g.answer, g.distractors)
+}
+
 // ---------- guided path (src/data/path.json) ----------
 
 const MAX_UNIT_WORDS = 20 // src/lib/pathUnits.ts
@@ -583,6 +633,19 @@ const enVerbs = [...loadEnDir<VerbEn>('verbs').filter((e) => !withEs || !hiddenV
 const enSentences = [...loadEnDir<SentenceEn>('sentences'), ...(withEs && existsSync(new URL('es/new/en/sentences.json', DATA)) ? readEnEs<SentenceEn>('sentences') : [])]
 const enTopics = loadEnFile<TopicEn>('topics.json')
 const enTips = loadEnFile<TipEn>('tips.json')
+const enGists = loadEnDir<GistEn>('gists')
+{
+  const gistIds = new Set(gists.map((g) => g.id))
+  const enGistIds = new Set(enGists.map((e) => e.id))
+  checkUniqueIds(enGists, 'en/gists')
+  for (const e of enGists) {
+    const where = `en/gists[${e.id}]`
+    if (!gistIds.has(e.id)) fail(where, 'no such text')
+    if (!isNonEmpty(e.en)) fail(where, 'needs en')
+    checkSummaries(where, e.answer, e.distractors)
+  }
+  for (const g of gists) if (!enGistIds.has(g.id)) fail(`gists[${g.id}]`, 'no English in en/gists')
+}
 
 const isTextList = (v: unknown): v is string[] => Array.isArray(v) && v.length > 0 && v.every(isNonEmpty)
 
@@ -683,7 +746,7 @@ if (errors.length) {
 const clozeCount = sentences.reduce((n, s) => n + (s.cloze?.length ?? 0), 0)
 console.log(
   `✓ Data OK — ${topics.length} topics, ${words.length} words, ${verbs.length} verbs, ` +
-    `${sentences.length} sentences (${clozeCount} cloze), ${tips.length} tips`,
+    `${sentences.length} sentences (${clozeCount} cloze), ${tips.length} tips, ${gists.length} short texts`,
 )
 
 // How much of the content has English, per topic (a word counts under its first topic).

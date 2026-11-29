@@ -1,0 +1,12 @@
+[
+  {
+    "id": "g201",
+    "en": "My boss asked me if I could work on Sunday. I told him I couldn't, because it was my grandmother's birthday. I thought he'd get angry, but he answered that it was no problem. In the end my coworker Luis covered my shift.",
+    "answer": "He didn't work on Sunday because of his grandma, the boss was fine and Luis covered.",
+    "distractors": [
+      "He had to work on Sunday because the boss refused him the day off.",
+      "He didn't work on Sunday because of his grandma and the boss got very angry.",
+      "He covered for his coworker Luis, who had his grandma's birthday party."
+    ]
+  }
+]

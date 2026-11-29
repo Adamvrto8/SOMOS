@@ -1,0 +1,12 @@
+[
+  {
+    "id": "g001",
+    "en": "Hi, Sofía. I'm not going to school today because I'm sick. Can you send me the homework tonight?",
+    "answer": "She's sick, stays home and asks her friend for the homework.",
+    "distractors": [
+      "She's sick but goes to school anyway and brings the homework.",
+      "Her friend is sick and she'll send her the homework tonight.",
+      "She's fine, she just doesn't feel like going to school today."
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "g001",
+    "es": "Hola, Sofía. Hoy no voy a la escuela porque estoy enferma. ¿Me mandas la tarea en la noche?",
+    "sk": "Ahoj, Sofía. Dnes nejdem do školy, lebo som chorá. Pošleš mi večer úlohu?",
+    "level": "A1",
+    "topics": ["school", "health"],
+    "answer": "Je chorá, ostáva doma a prosí kamarátku o úlohu.",
+    "distractors": [
+      "Je chorá, ale aj tak ide do školy a nesie úlohu.",
+      "Kamarátka je chorá a ona jej večer pošle úlohu.",
+      "Je zdravá, len sa jej dnes nechce ísť do školy."
+    ]
+  }
+]
